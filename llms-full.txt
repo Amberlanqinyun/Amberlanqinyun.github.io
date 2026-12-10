@@ -5128,6 +5128,162 @@ AI-search optimisation helps AI assistants such as ChatGPT, Claude and Perplexit
 # Guides (full text)
 
 <!-- blog-full:start -->
+## What is an AI marketing agency?
+URL: https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency
+Author: Amber Lan, AI marketing engineer, Auckland
+Updated: 2026-12-11
+
+Short answer: An AI marketing agency is a marketing firm that does most of its production work, such as research, content, search and reporting, with AI systems, while people set the strategy and review what goes out. The good ones build systems you can inspect. The weak ones add AI to the name of an ordinary retainer.
+
+What is an AI marketing agency?
+
+An AI marketing agency is a marketing firm that does most of its production work, such as research, content, search and reporting, with AI systems, while people set the strategy and review what goes out. The good ones build systems you can inspect. The weak ones add AI to the name of an ordinary retainer.
+
+An AI marketing agency is a marketing firm that does most of its production work, such as research, content, search and reporting, with AI systems, while people set the strategy and review what goes out.
+
+No regulator or industry body defines the term in Australia or New Zealand, so any agency can use it. That is why two firms with the same title can sell very different things. One has changed how the work is made. The other has changed its homepage.
+
+The demand is real on both sides. LocaliQ's December 2025 trends report, from 730+ small business owners and marketers (74% in the US or Canada), found nearly 60% using AI for some marketing and 60% working with at least one marketing partner. Owners already use AI themselves and already buy help. An AI marketing agency sits where those two habits meet.
+
+What does an AI marketing agency do, week to week?
+
+Week to week, an AI marketing agency runs a set of repeating jobs on AI systems: finding what customers search for, drafting content and ads, updating pages, following up enquiries and reporting results. A person at the agency reviews the output, and someone on your side approves anything published in your name.
+
+A typical week on a working system looks like this:
+
+Research. The system reads search data, competitor pages and your own enquiries, and lists what to write or fix next.
+
+Production. It drafts the pages, posts, emails or ad variants for that list, in your voice, from a brief a person signed off.
+
+Review. A person checks claims, prices and tone. Nothing is published before that check.
+
+Publishing and follow-up. Approved work goes out on your accounts. Enquiries get a first reply and are logged.
+
+Reporting. You see enquiries, their sources, cost per enquiry and a recommendation on what to stop.
+
+Agencies differ in how much of this they cover. Some run one job, such as AI search or ads. Others run the whole loop. The owner's test for whether you need one sorts the five types you will meet and who each suits.
+
+How is an AI digital marketing agency different from a traditional agency?
+
+An AI digital marketing agency differs from a traditional agency in who does the production. In a traditional agency, people produce the work and bill for their hours. In an AI agency, systems produce most of it and people review, so the price should follow scope and output more than hours.
+
+Traditional digital agencyAI marketing agency
+
+Who produces the workAccount and specialist staffAI systems, with staff reviewing
+
+How it is pricedMonthly retainer, often based on hoursFixed scope or output, sometimes setup plus monthly
+
+Speed of a first draftDaysMinutes to hours, then review time
+
+What you can inspectThe deliverablesThe deliverables and the system that made them
+
+Main riskPaying for hours that produce littleUnreviewed output going out under your name
+
+The line is blurry in practice. Many traditional agencies now use AI tools internally, which makes them faster without changing what you buy. That can be a perfectly good agency. It is a different purchase from a system built to run your marketing.
+
+AI-powered, AI-driven, AI-first, AI-native: do the labels mean different things?
+
+The labels have no fixed meanings, and agencies choose them for marketing reasons. As a rough guide, "AI-powered" and "AI-driven" usually mean an existing agency that has added AI tools, while "AI-first" and "AI-native" usually claim the agency was built around AI systems from the start.
+
+AI-powered, AI-driven, AI-based. Most often a conventional agency using AI tools inside its usual process.
+
+AI-first, AI-native. A claim that delivery was designed around AI systems, with fewer staff per client.
+
+Generative AI marketing agency. Usually content-led: text, images and video made with generative models.
+
+AI agent marketing agency. A claim that software agents carry out multi-step tasks, such as research followed by drafting and publishing.
+
+Treat every label as a claim to test. The five checks below take one meeting and work on all of them.
+
+What does an AI marketing agency cost in Australia and New Zealand?
+
+Published 2026 guides put most Australian digital marketing retainers at about AUD 2,000 to 6,000 a month and New Zealand retainers at NZD 500 to 10,000 or more, depending on how many channels are covered. AI-led services for a single job, such as AI SEO for a small business, start lower, at about AUD 800 to 2,000 a month.
+
+The figures behind that range:
+
+Precision Digital's April 2026 guide puts most Australian businesses at AUD 2,000 to 6,000 a month on digital marketing services.
+
+Digital Nomads HQ's June 2026 audit suggests AUD 1,500 to 3,000 a month for a local business on one channel, AUD 3,000 to 6,000 for an established business on two, and AUD 6,000 to 15,000 for multi-channel growth.
+
+Marketix Digital's November 2025 guide puts AI SEO for small businesses at AUD 800 to 2,000 a month.
+
+Jelly Digital's September 2026 price guide puts NZ retainers at NZD 500 to 1,500 a month for one channel, NZD 1,500 to 4,000 for multi-channel and NZD 4,000 to 10,000+ for full service.
+
+Growin, one NZ AI marketing agency that publishes prices, listed a Launch package at NZD 1,500 setup plus NZD 500 a month plus GST as of October 2026.
+
+Expect to ask. The same Digital Nomads HQ audit, of 411 service lines across 140 Australian agencies, found 78% publish no pricing. Get a written price and scope from every agency on your shortlist before a second meeting. The AI marketing cost guide compares all five ways to buy the work, and the agency cost guides for Australia and New Zealand break retainers down by service.
+
+How can you tell real AI systems from an AI label?
+
+You can tell real AI systems from a label by asking to see a system run on a real business, checking whether the price reflects it, and confirming what you keep if you leave. An agency with real systems can show the inputs, the output and the review step in a few minutes.
+
+Show me it running. A live or recorded run: what it read, what it produced, who approved it.
+
+Show me the pricing logic. Hours billed at the usual agency rate suggest the AI saves the agency time and the saving stays there.
+
+Show me where the person sits. Someone should approve anything published under your name, any customer contact and any spend.
+
+Show me what I keep. Pages, tracking, content and automations should live on your accounts.
+
+Show me the report. Enquiries, their sources and cost per enquiry. Impressions alone tell you little.
+
+For a longer version to take into meetings, use the 12 questions to ask an AI marketing agency before you sign.
+
+AI marketing agency, consultant, marketing engineer or in-house hire: which fits?
+
+An AI marketing agency fits when several channels must run every week and nobody inside has the hours. A consultant fits when you need direction. A marketing engineer fits when you want the system built and owned by you. An in-house hire fits when marketing is a full-time job every week.
+
+OptionWhat you getTypical 2026 costWhat you own at the endBest when
+
+AI marketing agencyMarketing run for you on the agency's systemsAUD 2,000 to 6,000 or NZD 500 to 10,000+ a month; single jobs from AUD 800Varies; ask before signingSeveral channels, no hours inside the business
+
+Traditional agencyA team and one contactThe same retainer rangesThe deliverablesYou want people to manage it for you
+
+AI consultant or freelancerAdvice, or one skill done wellAUD 80 to 200 or NZD 60 to 150 an hourThe advice or the work you paid forOne clear job, or you need a plan
+
+Marketing engineerThe AI systems built on your accounts, then handed overPriced per projectThe systems, pages and recordsYou want marketing that runs weekly on assets you own
+
+In-house marketing managerA full-time personAbout AUD 112,000 or NZD 106,000 a year advertised average, plus on-costsEverything, while they stayMarketing is a full week of work
+
+Hourly rates come from workspacein.com's 2026 pricing guide (AUD 80 to 200 an hour for standard freelance roles) and King Tide's July 2026 guide (NZD 60 to 150 an hour). Salaries are SEEK's advertised average of AUD 111,784 for marketing managers in Australia and SEEK's October 2026 advertised average of NZD 106,322 in New Zealand. The agency vs consultant guide and what a marketing engineer does go deeper on the two alternatives.
+
+How are marketing agencies using AI in 2026?
+
+Marketing agencies in 2026 use AI mostly for production: drafting content, researching keywords and audiences, building reports and writing ad variants. Fewer use it to run whole workflows from start to finish. The published evidence so far is that AI makes marketing faster more often than it makes it better.
+
+There is no reliable public count of what agencies themselves do, so the closest measure is of marketers. The Content Marketing Institute and MarketingProfs report "B2B Content and Marketing Trends: Insights for 2027", published November 2026, found 88% of B2B marketers say their organisation uses AI tools to create content. Asked what AI has contributed, 78% said speed and 12% said better performance.
+
+That gap is the thing to ask an agency about. Faster drafts are easy to get. Better results need a system that reads your own data, a person who reviews the output and a report that ties the work to enquiries.
+
+Where Amber Lan fits
+
+Amber Lan is an AI marketing engineer in Auckland who rebuilds a company's marketing function around AI agents and runs it with the client's team, working remotely across New Zealand and Australia. She is one engineer, so if you want a team to run campaigns for you each month, an agency from the Australian list or the New Zealand list fits better.
+
+If you want the system itself, built in weekly sprints on your own accounts, the five sprints show the order of the build and AI marketing services sets out what each agent runs.
+
+It starts with a written scope. Each build is scoped and priced per project.
+
+The short version
+
+An AI marketing agency does most of its production with AI systems while people set direction and review the work. The name has no fixed meaning, so judge the agency on what it can show you running, what it charges and what stays in your name.
+
+Most Australian retainers sit at AUD 2,000 to 6,000 a month and most New Zealand retainers at NZD 500 to 10,000 or more. If one channel brings your work or you have a few hours a week yourself, a freelancer or general AI tools will usually go further.
+
+To see which option fits your business, talk to Amber.
+
+Q: Is an AI marketing agency worth it for a small business?
+A: It is worth it when marketing has to run every week on more than one channel and nobody inside the business has the hours. If one channel brings most of your work, or you have a few hours a week yourself, a specialist freelancer or general AI tools usually cost less and do the job.
+Q: What is the difference between an AI marketing agency and a digital marketing agency?
+A: A digital marketing agency sells channel work, such as SEO, ads, content and email, produced mainly by people. An AI marketing agency sells the same outcomes with AI systems doing most of the production and people reviewing it. Many digital agencies now use AI tools internally, so ask what the AI does for you, the client.
+Q: Do AI marketing agencies replace my marketing team?
+A: No. They replace production hours: drafting, research, reporting and scheduling. Someone on your side still decides what the business says, approves anything published in its name and owns the customer relationships. Most arrangements work best with one named person inside the business who reviews the output each week.
+Q: How much does an AI marketing agency charge a month?
+A: Few publish prices. Published 2026 guides put Australian digital marketing retainers at about AUD 2,000 to 6,000 a month for most businesses, AI SEO for a small business at AUD 800 to 2,000 a month, and New Zealand retainers at NZD 500 to 10,000 or more a month depending on the number of channels.
+Q: How do I find an AI marketing agency near me?
+A: Start with a list that checks each provider against published criteria, then shortlist three. Location matters less than it did, because most of the work is done on your accounts and reviewed online. If meeting in person matters to you, filter by city first and apply the same checks.
+Q: Who owns the prompts, agents and data when the contract ends?
+A: It depends on the contract, so settle it before you sign. Pages, tracking, content and customer data should sit on accounts in your name from the first day. Ask in writing whether the automations and agent instructions transfer to you, are licensed to you, or stop when you cancel.
+
 ## How do New Zealand and Australian businesses rank higher in local search and AI answers?
 URL: https://www.flowai.co.nz/blog/local-search-ai-answers-nz-australia
 Author: Amber Lan, AI marketing engineer, Auckland
@@ -6813,7 +6969,7 @@ A: SEEK's October 2026 data shows an advertised average of AUD 111,784 for marke
 ## How to choose an AI marketing agency or provider: 12 questions to ask.
 URL: https://www.flowai.co.nz/blog/how-to-choose-an-ai-marketing-provider
 Author: Amber Lan, AI marketing engineer, Auckland
-Updated: 2026-10-13
+Updated: 2026-12-11
 
 Short answer: Choose an AI marketing provider by asking for a run of its system on a real business, then asking who reviews the work, who owns the agents, accounts and data, how it meets the NZ or Australian Privacy Act, what it measures, what it costs in writing, and how you leave. Score each answer and pick the provider that shows the most.
 
@@ -6823,7 +6979,7 @@ The right AI marketing provider shows you a working system, names the person who
 
 Labels are a weak signal in this market. Gartner estimated in June 2025 that only about 130 of the thousands of vendors selling agentic AI are real, in a warning about "agent washing", and predicted over 40% of agentic AI projects will be cancelled by the end of 2027. The same caution applies to marketing providers that have added "AI" to their name.
 
-If you are still deciding which kind of help you need, start with what AI marketing services include, or the overview of AI marketing services across New Zealand and Australia. This guide assumes you have a shortlist and want to compare it.
+If the term itself is new to you, what is an AI marketing agency? gives the definition and the prices. If you are still deciding which kind of help you need, start with what AI marketing services include, or the overview of AI marketing services across New Zealand and Australia. This guide assumes you have a shortlist and want to compare it.
 
 What should you prepare before the first call?
 
@@ -6921,7 +7077,7 @@ Claims about results without a client you can call
 
 Claims matter legally too. The Commerce Commission lists Fair Trading Act fines of up to $600,000 per offence for a business, and marketing an AI provider writes for you goes out under your name.
 
-How do you score providers side by side?
+How do you compare AI marketing agencies side by side?
 
 Score each provider from 0 to 3 on six criteria, multiply by the weight, and add up. The table puts the most weight on the running system, ownership and review, because those are hardest to fix after you sign. Price matters, but compare it only between providers that pass the first three.
 
@@ -10892,23 +11048,21 @@ A: Robert Walters' 2026 salary guide puts an Auckland CMO at NZD 230,000 to 300,
 ## Do you need an AI marketing agency in NZ?
 URL: https://www.flowai.co.nz/blog/do-you-need-an-ai-marketing-agency-nz
 Author: Amber Lan, AI marketing engineer, Auckland
-Updated: 2026-10-13
+Updated: 2026-12-11
 
 Short answer: You need an AI marketing agency when marketing must run every week across more than one channel and nobody inside the business has the hours to run it. Check that the agency runs real AI systems you can see and keep. If you have the time or only one channel, a freelancer or AI tools may serve you better.
 
-What is an AI marketing agency?
+Do you need an AI marketing agency?
 
-An AI marketing agency is a marketing provider whose delivery runs on AI systems it builds and operates, with people setting direction and reviewing the output. In New Zealand the label is used broadly, so two agencies with the same title can sell very different things, and the useful question is what the AI does for you.
+You need an AI marketing agency when marketing must run every week across more than one channel and nobody inside the business has the hours to run it. If you have the time, or one channel brings most of your work, a freelancer or AI tools may serve you better.
 
-An AI marketing agency is a marketing provider whose delivery runs on AI systems it builds and operates, such as agents, automations and models, with people setting direction and reviewing the output before it reaches customers.
+In New Zealand the label is used broadly, so two agencies with the same title can sell very different things. What is an AI marketing agency? gives the definition, the difference from a traditional agency and prices for Australia and New Zealand. This page covers the decision for an NZ owner.
 
-The demand behind the label is real. LocaliQ's December 2025 trends report, from 730+ small business owners and marketers (74% in the US or Canada), found nearly 60% using AI for some marketing and 60% working with at least one marketing partner. Owners already use AI themselves and already buy help, so agencies have added AI to the name. What sits behind the name varies.
+The demand behind the label is real. LocaliQ's December 2025 trends report, from 730+ small business owners and marketers (74% in the US or Canada), found nearly 60% using AI for some marketing and 60% working with at least one marketing partner. Owners already use AI themselves and already buy help, so agencies have added AI to the name.
 
-The cost guide for Australia and New Zealand covers the wider price picture. This page covers the decision.
+Which type of AI marketing agency are you looking at?
 
-What does an AI marketing agency do in practice?
-
-In practice an AI marketing agency in NZ falls into one of five types: a traditional agency using AI tools internally, an AI tool installer, a productised AI-led package, an AI search or AEO specialist, or a setup-and-train consultancy. Each type suits a different business, and some agencies combine two.
+An AI marketing agency in NZ falls into one of five types: a traditional agency using AI tools internally, an AI tool installer, a productised AI-led package, an AI search or AEO specialist, or a setup-and-train consultancy. Each type suits a different business, and some agencies combine two.
 
 TypeWhat you getHow it is usually pricedSuits
 
