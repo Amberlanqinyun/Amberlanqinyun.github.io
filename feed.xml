@@ -5,8 +5,17 @@
   <link href="https://www.flowai.co.nz/feed.xml" rel="self"/>
   <link href="https://www.flowai.co.nz/"/>
   <id>https://www.flowai.co.nz/</id>
-  <updated>2026-10-28T00:00:00+13:00</updated>
+  <updated>2026-12-11T00:00:00+13:00</updated>
   <author><name>Amber Lan</name></author>
+  <entry>
+    <title>What is an AI marketing agency?</title>
+    <link href="https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency"/>
+    <id>https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency</id>
+    <published>2026-12-11T00:00:00+13:00</published>
+    <updated>2026-12-11T00:00:00+13:00</updated>
+    <summary>An AI marketing agency runs your marketing on AI systems with people reviewing the work. What one does, what it costs in AUD and NZD, and how to judge one.</summary>
+    <category term="Costs and choices"/>
+  </entry>
   <entry>
     <title>How do New Zealand and Australian businesses rank higher in local search and AI answers?</title>
     <link href="https://www.flowai.co.nz/blog/local-search-ai-answers-nz-australia"/>
@@ -102,7 +111,7 @@
     <link href="https://www.flowai.co.nz/blog/how-to-choose-an-ai-marketing-provider"/>
     <id>https://www.flowai.co.nz/blog/how-to-choose-an-ai-marketing-provider</id>
     <published>2026-10-13T00:00:00+13:00</published>
-    <updated>2026-10-13T00:00:00+13:00</updated>
+    <updated>2026-12-11T00:00:00+13:00</updated>
     <summary>Twelve questions to ask any AI marketing agency or provider in NZ or Australia, the red flags to watch for, and a scoring table to compare your shortlist.</summary>
     <category term="Costs and choices"/>
   </entry>
@@ -318,7 +327,7 @@
     <link href="https://www.flowai.co.nz/blog/do-you-need-an-ai-marketing-agency-nz"/>
     <id>https://www.flowai.co.nz/blog/do-you-need-an-ai-marketing-agency-nz</id>
     <published>2026-10-02T00:00:00+13:00</published>
-    <updated>2026-10-13T00:00:00+13:00</updated>
+    <updated>2026-12-11T00:00:00+13:00</updated>
     <summary>What an AI marketing agency in NZ usually does, what it costs, how to spot real AI systems, and how it compares with a freelancer, a hire or an agent.</summary>
     <category term="Costs and choices"/>
   </entry>
