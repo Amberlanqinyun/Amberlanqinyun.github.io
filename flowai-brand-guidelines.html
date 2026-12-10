@@ -186,6 +186,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><strong>Grain is allowed, up to 4 percent.</strong> The site runs a fixed film grain at 2.5 percent. Grain is texture, not an ink.</li>
           <li><strong>Washes are the ceiling.</strong> A 12 to 16 percent Amber wash on one card is the most gradient a page may carry. No glows, no mesh, no glass.</li>
           <li><strong>Photographs are printed.</strong> Prefer halftone assets in the inks. A live full-colour image is printed into the page with <code>filter: grayscale(1) invert(0.93) contrast(0.92)</code>, so Cream, not white, is its brightest value.</li>
+          <li><strong>Portraits of people stay in full colour.</strong> Use real photographs of people at work, lit warm and low so they sit on the dark page. Crop square, round the corners to 16px, add the pane hairline, and keep each one small. Give a portrait a short label or pair it with an agent. Licensed photos only, with the source recorded in <code>assets/people/CREDITS.md</code>.</li>
         </ul>
       </div>
     </div>
@@ -326,7 +327,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><strong>No icons.</strong> No icon fonts, no inline SVG marks, no emoji. A step is a number in <code>.small</code>; a result is a large figure in the display type, not a gauge.</li>
           <li><strong>No cards, boxes, shadows or gradients.</strong> Hairlines at <code>--hair</code> do all the separating. The one exception is a live pattern frame like the demo above.</li>
           <li><strong>One label per intent.</strong> Every link to the contact page reads <strong>Work with me</strong>. A logo wall is logos alone.</li>
-          <li><strong>Printed images only.</strong> Halftone assets in the inks, or a full-colour image run through the print filter. Never a white slab on the dark page.</li>
+          <li><strong>Printed images, and people in full colour.</strong> Halftone assets in the inks, or a full-colour image run through the print filter. Portraits of people are the one exception and stay in colour. Never a white slab on the dark page.</li>
           <li><strong>No dashes in copy.</strong> Commas, colons and full stops carry the rhythm. Currency reads as AUD or NZD with the figure, when a price is shown at all.</li>
           <li><strong>Entity string intact.</strong> Amber Lan, AI marketing engineer, Auckland, New Zealand (flowai.co.nz). Never "Flow" alone, never "FlowAI".</li>
         </ul>
@@ -344,7 +345,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="doc">
         <ol class="check">
           <li>Count hexes outside the three inks. The answer is zero, with <code>#171715</code> and <code>#1d1c19</code> as the two allowed surfaces.</li>
-          <li>Look for <code>#fff</code>, <code>#000</code>, and any full-colour image that has not been printed.</li>
+          <li>Look for <code>#fff</code>, <code>#000</code>, and any full-colour image that has not been printed, portraits of people aside.</li>
           <li>Confirm one Amber job per viewport: the filled button or the result value, never both.</li>
           <li>Count eyebrows above section headlines. At most one for every three sections.</li>
           <li>List every contact-intent label. Each one reads Work with me.</li>
