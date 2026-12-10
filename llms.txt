@@ -108,6 +108,7 @@ Site structure:
   - /blog/marketing-engineer-jobs-nz-australia-2026: Demand for AI skills in New Zealand marketing is climbing: SEEK found AI skills in 4.0% of all NZ job ads in August 2026 and in 9.8% of Marketing & Communications ads. In July, NZ's 3.7% compared with Australia's 2.1%. The marketing engineer title itself has yet to reach local ads; the work is advertised under neighbouring titles.
 <!-- blog:end -->
 - /tools/benchmark: free 2-minute AI-readiness benchmark for businesses. No email required.
+- /tools/ai-marketing-readiness: free 4-minute AI marketing readiness check. Twelve questions score a marketing team across six areas (strategy and positioning, AI search visibility, content, leads and follow-up, measurement, team and guardrails) and name three priorities with a first step each.
 - /tools/pricing: free interactive pricing model (Lerner rule, economic value to the customer).
 - /tools/decision-map: free marketing decision map toolkit. List your marketing decisions, score value, risk and frequency, see which ones AI can make, which it drafts for approval and which stay human, then write one-page decision rules. Runs in the browser; nothing is sent.
 - /flowai-brand-guidelines: the brand system.
