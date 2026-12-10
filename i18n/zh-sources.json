@@ -307,6 +307,10 @@
     "source": "templates/reddit-opportunities.html",
     "sha": "1efd3fe1768e"
   },
+  "zh/tools/ai-marketing-readiness.html": {
+    "source": "tools/ai-marketing-readiness.html",
+    "sha": "5994b7c59c81"
+  },
   "zh/tools/benchmark.html": {
     "source": "tools/benchmark.html",
     "sha": "aeca5bfafe8e"

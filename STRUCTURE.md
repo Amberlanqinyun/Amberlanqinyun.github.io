@@ -18,7 +18,7 @@ Last updated: 2026-08-20
 | `/blog/` | Guide index, one substantial piece a week | Cluster plan at ~/Desktop/flowai-seo-cluster/. |
 | `/blog/ai-marketing-for-small-business-nz.html` | Pillar guide for the content cluster | Article + FAQPage + BreadcrumbList schema. |
 | `/tools/benchmark.html` | Free AI-readiness benchmark (lead magnet, no email gate) | WebApplication schema. |
-| `/tools/ai-marketing-readiness.html` | Free AI marketing readiness check (10 Dec 2026), after the Novamind AI readiness page: four context questions, twelve scored statements in six areas, a free result, and a report behind one email field (formsubmit). Answers travel in the address as `?a=` digits; `&view=report` opens the report. English only so far. | WebApplication schema. |
+| `/tools/ai-marketing-readiness.html` | Free AI marketing readiness check (10 Dec 2026), after the Novamind AI readiness page: four context questions, twelve scored statements in six areas, a free result, and a report behind one email field (formsubmit). Answers travel in the address as `?a=` digits; `&view=report` opens the report. Chinese twin at `zh/tools/ai-marketing-readiness.html` (its script block holds the Chinese copy and `/zh/` paths). | WebApplication schema. |
 | `/tools/pricing.html` | Free interactive Lerner-rule pricing model | WebApplication schema. |
 
 ## Pages deliberately not in the sitemap
