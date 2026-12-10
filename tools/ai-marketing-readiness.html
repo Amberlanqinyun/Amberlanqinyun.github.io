@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Tag Manager -->
+  <script>window.dataLayer=window.dataLayer||[];/* GTM loads once the page has loaded, so it never competes with the first paint; events pushed earlier wait in dataLayer. */(function(){function g(){(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NLHSQ2TQ');}if(document.readyState==='complete')g();else addEventListener('load',function(){('requestIdleCallback' in window)?requestIdleCallback(g,{timeout:1500}):setTimeout(g,200)},{once:true})})();</script>
+  <!-- End Google Tag Manager -->
+<title>AI marketing readiness check: how ready is your marketing for AI? | Amber Lan</title>
+<meta name="description" content="A free four-minute check that scores how ready your marketing is for AI across six areas, with your three priorities and a first step for each.">
+<meta name="theme-color" content="#0e0e0d">
+<link rel="canonical" href="https://www.flowai.co.nz/tools/ai-marketing-readiness">
+<!-- i18n:start -->
+<link rel="stylesheet" href="/assets/i18n.css?v=1">
+<script>(function(){try{var k='flowai-lang',d=document,c=/^zh/.test(d.documentElement.lang)?'zh':'en',p=localStorage.getItem(k);d.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-lang]');if(a)localStorage.setItem(k,a.getAttribute('data-lang'))});if(p&&p!==c){var l=d.querySelector('link[rel=alternate][hreflang='+(p==='zh'?'zh-Hans':'en')+']');if(l){var u=new URL(l.href);if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash)}}}catch(e){}})();</script>
+<!-- i18n:end -->
+  <link rel="alternate" type="application/atom+xml" title="Amber Lan" href="https://www.flowai.co.nz/feed.xml">
+<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+<meta property="og:title" content="AI marketing readiness check: how ready is your marketing for AI? | Amber Lan">
+<meta property="og:description" content="A free four-minute check that scores how ready your marketing is for AI across six areas, with your three priorities and a first step for each.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amber Lan">
+<meta property="og:url" content="https://www.flowai.co.nz/tools/ai-marketing-readiness">
+<meta property="og:image" content="https://www.flowai.co.nz/og.png?v=3">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": ["WebPage", "WebApplication"],
+      "@id": "https://www.flowai.co.nz/tools/ai-marketing-readiness",
+      "url": "https://www.flowai.co.nz/tools/ai-marketing-readiness",
+      "name": "AI marketing readiness check",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web browser",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "NZD" },
+      "description": "A free four-minute self-assessment that scores how ready a marketing team is for AI across six areas: strategy and positioning, AI search visibility, content, leads and follow-up, measurement, and team and guardrails.",
+      "isPartOf": { "@id": "https://www.flowai.co.nz/#website" },
+      "author": { "@id": "https://www.flowai.co.nz/#amber" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Amber Lan", "item": "https://www.flowai.co.nz/" },
+        { "@type": "ListItem", "position": 2, "name": "AI marketing readiness check", "item": "https://www.flowai.co.nz/tools/ai-marketing-readiness" }
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site-header.css">
+<link rel="stylesheet" href="/assets/site-footer.css?v=2">
+<link rel="stylesheet" href="/assets/motion.css">
+<script src="/assets/motion.js" defer></script>
+<style>
+  /* Page rules only. Tokens, type, buttons and sections come from the shared stylesheets.
+     The pattern follows the Novamind AI readiness check: intro, one question at a time,
+     the free result, then the report behind one email field. */
+  .rc-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+  /* One pane: the site's glass, without the hover lift */
+  .rc-pane, .rc-window, .rc-card, .rc-why {
+    border: 1px solid var(--pane-line, rgba(255,255,255,0.13)); border-radius: var(--pane-r, 22px);
+    background: var(--pane, var(--surface));
+    -webkit-backdrop-filter: var(--pane-blur, none); backdrop-filter: var(--pane-blur, none);
+    box-shadow: var(--pane-edge, none), var(--pane-shadow, none);
+  }
+  .rc-card, .rc-why { box-shadow: var(--pane-edge, none); }
+
+  /* Phases: main[data-phase] decides what shows */
+  main[data-phase="check"] .rc-intro,
+  main[data-phase="result"] .rc-intro, main[data-phase="result"] .rc-check,
+  main[data-phase="report"] .rc-intro, main[data-phase="report"] .rc-check, main[data-phase="report"] .rc-result { display: none; }
+  main[data-phase="check"] .rc-check { padding-top: clamp(6rem, 8vw, 7rem); }
+
+  /* ---- The check window ---- */
+  .rc-check { padding-block: 0 clamp(5rem, 9vw, 8rem); border-top: 0; }
+  .rc-window { position: relative; display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); max-width: 60rem; margin: 0 auto; overflow: hidden; text-align: left; }
+  .rc-window::after { content: ""; position: absolute; left: 12%; right: 12%; top: 0; height: 1px; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.7), transparent); }
+  .rc-side { display: flex; flex-direction: column; padding: 1.75rem 1rem 1.5rem; border-right: 1px solid rgba(255,255,255,0.09); background: rgba(255,255,255,0.02); }
+  .rc-side__k { margin: 0 0.6rem 0.75rem; color: var(--tier-meta, var(--soft)); font-size: 0.8125rem; }
+  .rc-side__list { margin: 0; padding: 0; list-style: none; display: grid; gap: 2px; }
+  .rc-side__list li { display: grid; grid-template-columns: 10px minmax(0, 1fr) auto; gap: 0.6rem; align-items: center; padding: 0.42rem 0.6rem; border-radius: 9px; color: var(--soft); font-size: 0.875rem; line-height: 1.3; }
+  .rc-side__list li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; box-shadow: inset 0 0 0 1px rgba(255,255,255,0.32); }
+  .rc-side__list li.is-on { background: rgba(255,255,255,0.07); color: var(--fg); }
+  .rc-side__list li.is-on::before { background: linear-gradient(90deg, var(--fg) 50%, transparent 50%); box-shadow: inset 0 0 0 1px var(--fg); }
+  .rc-side__list li.is-done { color: var(--muted); }
+  .rc-side__list li.is-done::before { background: var(--fg); box-shadow: none; }
+  .rc-side__list li span { font-size: 0.75rem; font-variant-numeric: tabular-nums; color: var(--tier-meta, var(--soft)); }
+  .rc-side__count { margin: auto 0.6rem 0; padding-top: 1.5rem; color: var(--tier-meta, var(--soft)); font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+
+  .rc-main { padding: clamp(1.35rem, 2.6vw, 1.9rem) clamp(1.25rem, 3.4vw, 2.75rem) clamp(1rem, 2vw, 1.4rem); min-height: 32rem; display: flex; flex-direction: column; }
+  .rc-top { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+  .rc-crumb, .rc-step { margin: 0; color: var(--tier-meta, var(--soft)); font-size: 0.875rem; }
+  .rc-crumb b { color: var(--fg); font-weight: 500; }
+  .rc-step { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .rc-progress { height: 2px; margin-top: 0.9rem; border-radius: var(--pill); background: rgba(255,255,255,0.12); overflow: hidden; }
+  .rc-progress i { display: block; width: 0; height: 100%; background: var(--fg); transition: width 420ms var(--ease); }
+  .rc-q { margin: clamp(1.5rem, 2.8vw, 2rem) 0 1.25rem; max-width: 26ch; font-size: clamp(1.4rem, 2.2vw, 1.8rem); font-weight: 500; letter-spacing: -0.025em; line-height: 1.2; text-wrap: balance; outline: 0; }
+  .rc-opts { display: grid; gap: 0.5rem; }
+  .rc-opt {
+    display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 0.9rem; align-items: center;
+    width: 100%; min-height: 48px; padding: 0.55rem 1rem; text-align: left;
+    border: 1px solid rgba(255,255,255,0.14); border-radius: var(--radius);
+    background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.018));
+    color: var(--fg); font: inherit; font-size: 1rem; line-height: 1.35; cursor: pointer;
+    transition: border-color 180ms ease, background-color 180ms ease, color 180ms ease, transform 200ms var(--ease);
+  }
+  .rc-opt kbd { display: grid; place-items: center; width: 26px; height: 26px; border: 1px solid rgba(255,255,255,0.2); border-radius: 7px; color: var(--soft); font: inherit; font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+  .rc-opt:hover { border-color: rgba(255,255,255,0.42); }
+  .rc-opt:active { transform: translateY(1px) scale(0.99); }
+  .rc-opt:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .rc-opt.is-sel { background: var(--fg); border-color: var(--fg); color: var(--ink); }
+  .rc-opt.is-sel kbd { border-color: rgba(14,14,13,0.3); color: rgba(14,14,13,0.65); }
+  .rc-opt--unsure { color: var(--muted); }
+  .rc-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: auto; padding-top: 1rem; }
+  .rc-back, .rc-linkbtn { padding: 0.5rem 0; border: 0; background: none; color: var(--muted); font: inherit; font-size: 0.9375rem; cursor: pointer; }
+  .rc-back::before { content: "\2190\00a0"; }
+  .rc-back:hover, .rc-linkbtn:hover { color: var(--fg); }
+  .rc-back:disabled { opacity: 0.35; cursor: default; }
+  .rc-back:focus-visible, .rc-linkbtn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+  .rc-linkbtn { border-bottom: 1px solid var(--hair-strong); padding: 0 0 2px; }
+  .rc-hint { margin: 0; color: var(--tier-meta, var(--soft)); font-size: 0.8125rem; }
+  @media (hover: none), (max-width: 760px) { .rc-hint { display: none; } }
+  @media (max-width: 760px) {
+    .rc-window { grid-template-columns: 1fr; }
+    .rc-side { display: none; }
+    .rc-main { min-height: 0; }
+  }
+
+  /* ---- What you get ---- */
+  .rc-get { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.9rem; margin-top: clamp(3rem, 6vw, 4.5rem); text-align: left; }
+  @media (max-width: 960px) { .rc-get { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 520px) { .rc-get { grid-template-columns: 1fr; } }
+  .rc-card { padding: 0.6rem 0.6rem 1.5rem; }
+  .rc-card__fig { display: grid; place-content: center; height: 9.5rem; border-radius: 16px; background: rgba(255,255,255,0.035); box-shadow: inset 0 1px 0 rgba(255,255,255,0.07); }
+  .rc-card__n { margin: 1.1rem 0.6rem 0.4rem; color: var(--tier-meta, var(--soft)); font-size: 0.8125rem; font-variant-numeric: tabular-nums; }
+  .rc-card__t { margin: 0 0.6rem; color: var(--fg); font-size: 0.9875rem; line-height: 1.45; text-wrap: pretty; }
+  .rc-fig-score { grid-template-columns: auto auto; align-items: baseline; column-gap: 4px; }
+  .rc-fig-score b { color: var(--fg); font-size: 3.1rem; font-weight: 600; letter-spacing: -0.04em; line-height: 1; }
+  .rc-fig-score span { color: var(--soft); font-size: 0.875rem; }
+  .rc-fig-score em { grid-column: 1 / -1; margin-top: 0.5rem; color: var(--soft); font-size: 0.8125rem; font-style: normal; }
+  .rc-fig-bars { gap: 9px; align-content: center; justify-content: stretch; padding: 0 1.4rem; }
+  .rc-fig-bars i { display: block; height: 3px; border-radius: var(--pill); background: linear-gradient(90deg, var(--fg) var(--w), rgba(255,255,255,0.14) var(--w)); }
+  .rc-fig-rows { gap: 8px; justify-content: stretch; padding: 0 1.2rem; }
+  .rc-fig-rows span { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem; align-items: center; padding: 0.5rem 0.7rem; border: 1px solid rgba(255,255,255,0.12); border-radius: 9px; color: var(--muted); font-size: 0.75rem; font-variant-numeric: tabular-nums; }
+  .rc-fig-rows i { height: 3px; border-radius: var(--pill); background: rgba(255,255,255,0.2); }
+  .rc-fig-sheet div { display: grid; gap: 7px; width: 5.6rem; padding: 0.9rem 0.8rem 1.1rem; border: 1px solid rgba(255,255,255,0.18); border-radius: 8px; background: rgba(255,255,255,0.05); transform: rotate(4deg); }
+  .rc-fig-sheet b { height: 4px; width: 55%; border-radius: var(--pill); background: var(--fg); }
+  .rc-fig-sheet i { height: 2px; border-radius: var(--pill); background: rgba(255,255,255,0.24); }
+
+  /* ---- Why it matters ---- */
+  .rc-why { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; max-width: 52rem; margin: 0 auto; padding: clamp(1.75rem, 4vw, 3rem) clamp(1.5rem, 4.5vw, 3.5rem); }
+  .rc-why__fig { margin: 0; color: var(--fg); font-size: clamp(5rem, 11vw, 8.5rem); font-weight: 600; letter-spacing: -0.05em; line-height: 0.9; }
+  .rc-why__fig sup { font-size: 0.36em; vertical-align: top; position: relative; top: 0.25em; letter-spacing: 0; }
+  .rc-why__h { margin: 0 0 0.9rem; color: var(--tier-meta, var(--soft)); font-size: 0.875rem; font-weight: 450; letter-spacing: 0; line-height: 1.4; }
+  .rc-why__line { margin: 0; color: var(--fg); font-size: clamp(1.15rem, 1.9vw, 1.45rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.32; text-wrap: pretty; }
+  .rc-why__src { margin: 1rem 0 0; padding-bottom: 1rem; border-bottom: 1px solid var(--hair); font-size: 0.8125rem; }
+  .rc-why__src .text-link { color: var(--soft); font-size: inherit; }
+  .rc-why__after { margin: 1rem 0 0; color: var(--muted); font-size: 0.9875rem; line-height: 1.55; text-wrap: pretty; }
+  @media (max-width: 640px) { .rc-why { grid-template-columns: 1fr; } }
+
+  /* ---- Result ---- */
+  .rc-result { padding-top: clamp(8rem, 13vw, 10.5rem); padding-bottom: clamp(4rem, 8vw, 6rem); border-top: 0; }
+  @media (min-width: 761px) {
+    main .rc-result .stack, main .rc-result .stack > * { text-align: center !important; margin-inline: auto !important; }
+  }
+  @media (max-width: 760px) { .rc-again { text-align: left !important; } }
+  .rc-stage { font-size: var(--display); outline: 0; }
+  .stack > .rc-score { margin-top: var(--s-4); color: var(--muted); font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+  .rc-score b { color: var(--accent); font-weight: 600; }
+  .rc-bars { display: grid; gap: 1.15rem; max-width: 40rem; margin: clamp(2.5rem, 5vw, 3.5rem) auto 0; padding: clamp(1.5rem, 3vw, 2rem) clamp(1.25rem, 3.4vw, 2.25rem); text-align: left; }
+  .rc-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.5rem 1rem; }
+  .rc-bar span { color: var(--fg); font-size: 0.9375rem; }
+  .rc-bar b { color: var(--fg); font-size: 0.9375rem; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .rc-bar i { grid-column: 1 / -1; display: block; height: 3px; border-radius: var(--pill); background: rgba(255,255,255,0.13); overflow: hidden; }
+  .rc-bar i::after { content: ""; display: block; width: var(--w, 0%); height: 100%; border-radius: inherit; background: var(--fg); transition: width 900ms var(--ease); }
+  .rc-note { max-width: 40rem; margin: 1.25rem auto 0; color: var(--soft); font-size: 0.875rem; line-height: 1.5; text-align: left; }
+
+  .rc-gate { position: relative; max-width: 40rem; margin: clamp(3rem, 6vw, 4.5rem) auto 0; padding-top: 4.5rem; }
+  .rc-gate__peek { position: absolute; left: 50%; top: 0; width: min(78%, 26rem); transform: translateX(-50%) rotate(-1.2deg); padding: 1rem 1.25rem 4rem; border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; background: rgba(255,255,255,0.03); text-align: left; }
+  .rc-gate__peek p { margin: 0 0 0.6rem; color: var(--soft); font-size: 0.8125rem; }
+  .rc-gate__peek ol { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.4rem; color: var(--muted); font-size: 0.875rem; filter: blur(4px); user-select: none; }
+  .rc-gate__card { position: relative; padding: clamp(1.75rem, 4vw, 2.5rem) clamp(1.25rem, 4vw, 2.5rem); text-align: center; background: var(--pane, var(--surface)), var(--bg); }
+  .rc-gate__h { font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 500; letter-spacing: -0.03em; }
+  .rc-gate__lede { max-width: 34ch; margin: 0.9rem auto 0; color: var(--muted); font-size: 0.9875rem; line-height: 1.5; text-wrap: pretty; }
+  .rc-form { display: flex; gap: 0.5rem; max-width: 27rem; margin: 1.5rem auto 0; }
+  .rc-form input[type="email"] { flex: 1; min-width: 0; min-height: 48px; padding: 0 1.1rem; border: 1px solid rgba(255,255,255,0.16); border-radius: var(--pill); background: linear-gradient(180deg, rgba(255,255,255,0.055), rgba(255,255,255,0.02)); box-shadow: inset 0 1px 0 rgba(255,255,255,0.09); color: var(--fg); font: inherit; font-size: 1rem; }
+  .rc-form input[type="email"]::placeholder { color: var(--soft); }
+  .rc-form input[type="email"]:focus { outline: 0; border-color: rgba(255,255,255,0.4); }
+  .rc-form .btn { white-space: nowrap; }
+  @media (max-width: 520px) { .rc-form { flex-direction: column; } .rc-form .btn { justify-content: center; } }
+  .rc-form__status { margin: 0.75rem 0 0; color: var(--fg); font-size: 0.875rem; }
+  .rc-form__status:empty { display: none; }
+  .rc-gate .rc-gate__note { margin: 1.1rem auto 0; max-width: 34ch; color: var(--soft); font-size: 0.8125rem; }
+  .rc-gate__note a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .rc-again { margin-top: 2rem; font-size: 0.9375rem; text-align: center; }
+
+  /* ---- Report ---- */
+  .rc-report { padding-top: clamp(8rem, 13vw, 10.5rem); padding-bottom: clamp(4rem, 8vw, 6rem); border-top: 0; }
+  .rc-report .wrap { max-width: 56rem; }
+  .rc-rep-head h2 { margin-top: var(--s-4); font-size: var(--h2); outline: 0; }
+  .rc-rep-sum { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: clamp(1.25rem, 4vw, 3rem); align-items: center; margin-top: clamp(2rem, 4vw, 3rem); padding-block: clamp(1.5rem, 3vw, 2rem); border-block: 1px solid var(--hair); }
+  .rc-rep-score { margin: 0; white-space: nowrap; }
+  .rc-rep-score b { color: var(--accent); font-size: clamp(4rem, 9vw, 6.5rem); font-weight: 600; letter-spacing: -0.05em; line-height: 0.9; font-variant-numeric: tabular-nums; }
+  .rc-rep-score span { margin-left: 4px; color: var(--soft); font-size: 1rem; }
+  .rc-rep-stage { margin: 0; color: var(--fg); font-size: clamp(1.4rem, 2.4vw, 1.85rem); font-weight: 500; letter-spacing: -0.025em; }
+  .rc-rep-meaning { margin: 0.5rem 0 0; max-width: 46ch; color: var(--muted); line-height: 1.55; text-wrap: pretty; }
+  .rc-rep-h { margin: clamp(3rem, 6vw, 4.5rem) 0 1.5rem; font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 500; letter-spacing: -0.03em; }
+  .rc-prios { margin: 0; padding: 0; list-style: none; display: grid; gap: 0.9rem; }
+  .rc-prio { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); gap: 0.25rem 1rem; padding: clamp(1.25rem, 2.6vw, 1.75rem); }
+  .rc-prio__n { grid-row: 1 / span 3; color: var(--soft); font-size: 0.875rem; font-variant-numeric: tabular-nums; padding-top: 0.2rem; }
+  .rc-prio__area { margin: 0; color: var(--soft); font-size: 0.8125rem; }
+  .rc-prio__step { margin: 0.2rem 0 0; color: var(--fg); font-size: clamp(1.1rem, 1.7vw, 1.3rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.32; text-wrap: pretty; }
+  .rc-prio__guide { margin: 0.8rem 0 0; font-size: 0.9375rem; }
+  .rc-areas { display: grid; }
+  .rc-area { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: 0.5rem clamp(1.25rem, 4vw, 3rem); padding: 1.5rem 0; border-top: 1px solid var(--hair); }
+  .rc-area__head { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.6rem 1rem; align-content: start; }
+  .rc-area__head span { color: var(--fg); font-weight: 500; }
+  .rc-area__head b { color: var(--fg); font-weight: 500; font-variant-numeric: tabular-nums; }
+  .rc-area__head i { grid-column: 1 / -1; display: block; height: 3px; border-radius: var(--pill); background: linear-gradient(90deg, var(--fg) var(--w), rgba(255,255,255,0.13) var(--w)); }
+  .rc-area p { margin: 0; color: var(--muted); line-height: 1.6; text-wrap: pretty; }
+  @media (max-width: 640px) { .rc-area { grid-template-columns: 1fr; } .rc-rep-sum { grid-template-columns: 1fr; } }
+  .rc-start { margin-top: clamp(2.5rem, 5vw, 3.5rem); padding: clamp(1.5rem, 3.4vw, 2.25rem); }
+  .rc-start__k { margin: 0; color: var(--soft); font-size: 0.8125rem; }
+  .rc-start__t { margin: 0.5rem 0 0; max-width: 40ch; color: var(--fg); font-size: clamp(1.2rem, 2vw, 1.5rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.3; text-wrap: pretty; }
+  .rc-start__l { margin: 1.1rem 0 0; }
+  .rc-rep-actions { display: flex; flex-wrap: wrap; gap: 0.75rem 1rem; align-items: center; margin-top: clamp(2rem, 4vw, 3rem); }
+  .rc-rep-actions .rc-linkbtn { margin-left: 0.5rem; }
+
+  @media (prefers-reduced-motion: reduce) { .rc-opt, .rc-progress i, .rc-bar i::after { transition: none; } }
+
+  /* The report on paper: ink on white, the page furniture left out */
+  @media print {
+    .site-header, .site-footer, .grain, .contact, .rc-rep-actions, .sticky-cta, .skip-link, canvas, .liquid-stage, .sky { display: none !important; }
+    html, body, main { background: #fff !important; }
+    body::before, body::after, main::before, main::after, section::before, section::after { display: none !important; }
+    .rc-report { padding: 0; }
+    .rc-report, .rc-report * { color: #161616 !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; box-shadow: none !important; }
+    .rc-report .rc-pane { background: #fff !important; border-color: #cfcfcf !important; }
+    .rc-rep-sum, .rc-area { border-color: #d9d9d9 !important; }
+    .rc-area__head i { background: linear-gradient(90deg, #161616 var(--w), #dcdcdc var(--w)) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .rc-prio, .rc-area, .rc-start { break-inside: avoid; }
+    .rc-report a { text-decoration: underline; border: 0; }
+  }
+</style>
+<link rel="preload" href="/fonts/google-sans-flex-vf.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/claude.css?v=14">
+<link rel="stylesheet" href="/assets/highend.css?v=11">
+<link rel="stylesheet" href="/assets/liquid.css?v=1">
+<script src="/assets/liquid.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/glass.css?v=25">
+<script src="/assets/glass.js?v=3" defer></script>
+<script>document.documentElement.className += ' has-nav';</script>
+<script src="/assets/nav.js?v=1" defer onerror="document.documentElement.classList.remove('has-nav')"></script>
+</head>
+<body data-motion="auto">
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NLHSQ2TQ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__brand" href="/" aria-label="Amber Lan home">
+      <img class="site-header__brand-mark" src="/assets/flowai-mark.svg?v=2" width="24" height="24" alt="" aria-hidden="true">
+      <span class="site-header__brand-text">Amber Lan</span>
+    </a>
+    <nav class="site-header__nav" aria-label="Primary navigation">
+      <a href="/ai-marketing-services/">Services</a>
+      <a href="/sprints/">How it works</a>
+      <a href="/blog/">Guides</a>
+      <a href="/about">About</a>
+      <span class="lang-switch" role="group" aria-label="Language"><a href="/tools/ai-marketing-readiness" lang="en" hreflang="en" data-lang="en" aria-current="true">EN</a><span class="lang-switch__sep" aria-hidden="true">|</span><a href="/zh/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh">中文</a></span>
+      <a class="site-header__cta" href="/contact">Work with me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" data-phase="intro">
+  <section class="hero centered rc-intro" aria-labelledby="rc-title">
+    <div class="wrap">
+      <div class="stack">
+        <p class="eyebrow">Free check · about four minutes</p>
+        <h1 id="rc-title">See how ready your marketing is for AI.</h1>
+        <p class="lead">Answer twelve questions in about four minutes. You get a score in six areas and the first steps that matter most for your marketing.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#check" data-rc-start>Start the check</a>
+        </div>
+      </div>
+    </div>
+    <div class="liquid-card hero-fact" role="note">
+      <span class="liquid-card__label">Questions</span>
+      <b class="liquid-card__big">12</b>
+      <span class="liquid-card__note">four minutes, a score and a stage</span>
+    </div>
+  </section>
+
+  <section id="check" class="rc-check rc-intro-keep" aria-label="The AI marketing readiness check">
+    <div class="wrap">
+      <div class="rc-window" id="rcWindow">
+        <aside class="rc-side" aria-label="Your progress">
+          <p class="rc-side__k">Your check</p>
+          <ol class="rc-side__list" id="rcSide"></ol>
+          <p class="rc-side__count" id="rcCount">0 of 16 answered</p>
+        </aside>
+        <div class="rc-main">
+          <div class="rc-top">
+            <p class="rc-crumb"><span>AI marketing readiness</span> <span aria-hidden="true">/</span> <b id="rcSection">About you</b></p>
+            <p class="rc-step" id="rcStep">1 of 4</p>
+          </div>
+          <div class="rc-progress" aria-hidden="true"><i id="rcBar"></i></div>
+          <h2 class="rc-q" id="rcQ" tabindex="-1"></h2>
+          <div class="rc-opts" id="rcOpts" role="radiogroup" aria-labelledby="rcQ"></div>
+          <div class="rc-foot">
+            <button class="rc-back" type="button" id="rcBack" disabled>Back</button>
+            <p class="rc-hint" id="rcHint">Press 1 to 5 to answer</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rc-intro centered" aria-labelledby="get-title">
+    <div class="wrap">
+      <div class="stack reveal">
+        <h2 id="get-title">What you get.</h2>
+      </div>
+      <div class="rc-get reveal">
+        <div class="rc-card">
+          <div class="rc-card__fig rc-fig-score" aria-hidden="true"><b>68</b><span>/100</span><em>Scaling</em></div>
+          <p class="rc-card__n">01</p>
+          <p class="rc-card__t">Your score out of 100 and your readiness stage.</p>
+        </div>
+        <div class="rc-card">
+          <div class="rc-card__fig rc-fig-bars" aria-hidden="true"><i style="--w:74%"></i><i style="--w:52%"></i><i style="--w:63%"></i><i style="--w:38%"></i><i style="--w:58%"></i><i style="--w:46%"></i></div>
+          <p class="rc-card__n">02</p>
+          <p class="rc-card__t">A score for each of six areas, from positioning to measurement.</p>
+        </div>
+        <div class="rc-card">
+          <div class="rc-card__fig rc-fig-rows" aria-hidden="true"><span>01<i></i></span><span>02<i></i></span><span>03<i></i></span></div>
+          <p class="rc-card__n">03</p>
+          <p class="rc-card__t">Your three priorities, each with a first step your team can start on.</p>
+        </div>
+        <div class="rc-card">
+          <div class="rc-card__fig rc-fig-sheet" aria-hidden="true"><div><b></b><i></i><i></i><i></i><i></i></div></div>
+          <p class="rc-card__n">04</p>
+          <p class="rc-card__t">A report you can save as a PDF and share with your team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rc-intro" aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="rc-why reveal">
+        <p class="rc-why__fig" aria-hidden="true">13<sup>%</sup></p>
+        <div class="rc-why__body">
+          <h2 id="why-title" class="rc-why__h">Why it matters.</h2>
+          <p class="rc-why__line">77% of Australian marketers use AI tools every week. 13% have had formal training in them.</p>
+          <p class="rc-why__src"><a class="text-link" href="https://adma.com.au/resources/adma-appoints-dr-sage-kelly-guide-ai-policy-and-adoption-new-study-shows-widespread-ai-use-limited" target="_blank" rel="noopener">ADMA, State of AI in Marketing Survey, 2025</a></p>
+          <p class="rc-why__after">Most teams already use AI. These twelve questions show where yours has a system behind it, and where to build one next.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="rc-intro centered" aria-labelledby="areas-title">
+    <div class="wrap">
+      <div class="stack reveal">
+        <h2 id="areas-title">Six areas, two questions each.</h2>
+        <p class="lead">Each area is one part of a marketing function that runs on AI agents.</p>
+      </div>
+      <div class="narrow reveal" style="text-align:left; margin-top: clamp(3rem, 6vw, 4.5rem)">
+        <ul class="systems">
+          <li><b>Strategy and positioning</b><span>The jobs you give AI, and the positioning and voice it works from.</span></li>
+          <li><b>AI search visibility</b><span>Whether ChatGPT, Perplexity and Google's AI answers recommend you.</span></li>
+          <li><b>Content</b><span>Content drafted from your own sources, approved by a person, and reused well.</span></li>
+          <li><b>Leads and follow-up</b><span>Finding the right accounts and replying to every enquiry quickly.</span></li>
+          <li><b>Measurement</b><span>One report that updates itself, and a clear view of what AI returns.</span></li>
+          <li><b>Team and guardrails</b><span>Trained people, approved tools and clear rules for data and claims.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- The free result: stage, score and the six bars -->
+  <section class="rc-result centered" id="result" aria-labelledby="res-stage" hidden>
+    <div class="wrap">
+      <div class="stack">
+        <p class="eyebrow">Your AI marketing readiness</p>
+        <h2 class="rc-stage" id="res-stage" tabindex="-1"></h2>
+        <p class="rc-score"><b id="resScore"></b> <span>out of 100</span></p>
+        <p class="lead" id="resMeaning"></p>
+      </div>
+      <div class="rc-pane rc-bars" id="resBars"></div>
+      <p class="rc-note" id="resNotSure" hidden></p>
+
+      <div class="rc-gate" id="gate">
+        <div class="rc-gate__peek" aria-hidden="true">
+          <p>Your three priorities</p>
+          <ol id="gatePeek"></ol>
+        </div>
+        <div class="rc-pane rc-gate__card">
+          <h3 class="rc-gate__h">See your full report.</h3>
+          <p class="rc-gate__lede">Your three priorities with first steps, a reading for each area, and where I would start.</p>
+          <form class="rc-form" id="gateForm" novalidate>
+            <label class="rc-visually-hidden" for="gateEmail">Work email</label>
+            <input id="gateEmail" name="email" type="email" autocomplete="email" inputmode="email" enterkeyhint="send" required placeholder="Work email">
+            <div class="hp" aria-hidden="true">
+              <label for="gateRole">Leave this field empty</label>
+              <input id="gateRole" name="company-role" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <button class="btn btn-primary" type="submit">Get my report</button>
+          </form>
+          <p class="rc-form__status" id="gateStatus" role="status" aria-live="polite"></p>
+          <p class="form-note rc-gate__note">Your email is used only to open this report and to correspond about it. <a href="/privacy">Privacy</a>.</p>
+        </div>
+      </div>
+      <p class="rc-again"><button class="rc-linkbtn" type="button" data-rc-again>Take the check again</button></p>
+    </div>
+  </section>
+
+  <!-- The report, opened by the email form. Its address carries the answers, so the link is the report. -->
+  <section class="rc-report" id="report" aria-labelledby="rep-title" hidden>
+    <div class="wrap">
+      <div class="rc-rep-head">
+        <p class="eyebrow" id="repDate"></p>
+        <h2 id="rep-title" tabindex="-1">Your AI marketing readiness report.</h2>
+        <div class="rc-rep-sum">
+          <p class="rc-rep-score"><b id="repScore"></b><span>/100</span></p>
+          <div>
+            <p class="rc-rep-stage" id="repStage"></p>
+            <p class="rc-rep-meaning" id="repMeaning"></p>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="rc-rep-h">Your three priorities.</h3>
+      <ol class="rc-prios" id="repPrios"></ol>
+
+      <h3 class="rc-rep-h">Area by area.</h3>
+      <div class="rc-areas" id="repAreas"></div>
+
+      <div class="rc-pane rc-start" id="repStart"></div>
+
+      <div class="rc-rep-actions">
+        <button class="btn" type="button" id="repPrint">Save this report as a PDF</button>
+        <button class="btn" type="button" id="repCopy">Copy the link</button>
+        <button class="rc-linkbtn" type="button" data-rc-again>Take the check again</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact centered" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="stack">
+        <h2 id="cta-title">Turn your score into a plan.</h2>
+        <p class="lead">I work with your team to build the system behind your weakest area first, then the next one.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="/contact">Work with me</a>
+          <a class="text-link" href="/sprints/">See how it works</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<script>
+(function () {
+  'use strict';
+  /* The AI marketing readiness check. Every word and the arithmetic live here.
+     Scoring runs in the browser. The answers travel in the address as sixteen
+     digits (?a=), so a report link is the report; nothing typed in the form does. */
+  var TO = 'amber.lan.growth.digital@gmail.com';
+  var PATH = '/tools/ai-marketing-readiness';
+  var ORIGIN = 'https://www.flowai.co.nz';
+  var UTM = 'utm_source=ai-marketing-readiness&utm_medium=report&utm_campaign=ai-marketing-readiness-check';
+
+  var AREAS = [
+    { id: 'strategy', name: 'Strategy and positioning', sprint: { url: '/sprints/positioning', say: 'the positioning sprint' }, readings: [
+      'People on your team are already trying AI, which is a good start. Pick three marketing jobs for it, and give each one a number to move and an owner.',
+      'You have priorities and owners. Next, write your positioning and voice on one page, so every person and every agent works from the same source.',
+      'Your strategy is clear. Review the list of AI jobs each quarter and retire anything that has stopped paying back.' ] },
+    { id: 'search', name: 'AI search visibility', sprint: { url: '/sprints/ai-search', say: 'the AI search sprint' }, readings: [
+      'Buyers now ask ChatGPT and Google’s AI answers before they visit a site. Ask them the ten questions your buyers ask, and note who gets recommended.',
+      'You know where you appear. Next, put a clear answer, structured data and citable proof on your five most important pages.',
+      'AI answers already recommend you. Track the same questions every month, and add new proof as you earn it.' ] },
+    { id: 'content', name: 'Content', sprint: { url: '/sprints/content-engine', say: 'the content sprint' }, readings: [
+      'Your content may depend on whoever has time that week. Give AI one source folder and one voice guide, and name who approves each piece.',
+      'AI is drafting for you. Next, turn each strong piece into posts, emails and pages through the same written steps.',
+      'Your content runs as a system. Measure which pieces bring enquiries, and brief the next month from that.' ] },
+    { id: 'pipeline', name: 'Leads and follow-up', sprint: { url: '/sprints/outbound', say: 'the outbound sprint' }, readings: [
+      'Finding and answering leads is mostly manual today. Write your ideal customer on half a page, and let AI build a first list for you to review.',
+      'AI is helping with research. Next, draft every first reply with it, so each enquiry hears back the same day, approved by a person.',
+      'Your follow-up is fast and personal. Keep a person approving what goes out, and test one new audience each quarter.' ] },
+    { id: 'measurement', name: 'Measurement', sprint: { url: '/sprints/analytics', say: 'the measurement sprint' }, readings: [
+      'Your numbers live in several tools. Put the four that matter most on one page that refreshes without anyone building it.',
+      'You can see the main numbers. Next, record a baseline for each AI job, so you can show what it returns.',
+      'You measure what AI returns. Move time and budget towards the jobs that pay back fastest.' ] },
+    { id: 'team', name: 'Team and guardrails', sprint: { url: '/contact', say: 'a written plan, because a team gap needs a plan before a system' }, readings: [
+      'Your marketers may be learning AI on their own. Publish a short list of approved tools, and run a one-hour session on using them well.',
+      'Training has started. Next, write one page of rules for customer data, brand claims and what a person must approve.',
+      'Your team uses AI with confidence. Share what your best users do, so everyone learns from them.' ] }
+  ];
+
+  /* The twelve scored statements, two per area, in the order they are asked */
+  var STATEMENTS = [
+    { area: 'strategy', text: 'We have a short list of marketing jobs for AI, each tied to a result we can measure.',
+      step: 'Pick three marketing jobs for AI. Give each one a number to move and an owner.',
+      guide: { title: "How to build an AI marketing strategy for a small business.", slug: 'ai-marketing-strategy-small-business' } },
+    { area: 'strategy', text: 'Our positioning and voice are written down clearly enough for an AI agent to follow.',
+      step: 'Write your positioning, audience and voice on one page that people and agents both work from.',
+      guide: { title: "How do you run a whole marketing function on Claude Code?", slug: 'running-marketing-on-claude-code' } },
+    { area: 'search', text: 'We know whether ChatGPT, Perplexity and Google’s AI answers recommend us for the questions our buyers ask.',
+      step: 'Ask ChatGPT, Perplexity and Google the ten questions your buyers ask, and note who gets recommended.',
+      guide: { title: "How to get your business mentioned by ChatGPT.", slug: 'how-to-get-mentioned-by-chatgpt' } },
+    { area: 'search', text: 'Our website is ready for AI answers, with clear answers on the page, structured data and proof others can cite.',
+      step: 'Run the AEO checklist on your five most important pages.',
+      guide: { title: "The AEO checklist for small business (2026).", slug: 'aeo-checklist' } },
+    { area: 'content', text: 'AI drafts our content from our own sources and voice, and a person approves every piece.',
+      step: 'Give AI one source folder and one voice guide, and name who approves each piece.',
+      guide: { title: "What is an AI marketing agent? A definition for small business.", slug: 'what-is-an-ai-marketing-agent' } },
+    { area: 'content', text: 'One strong piece of work becomes posts, emails and pages through a repeatable system.',
+      step: 'Take your best article this quarter, turn it into five posts and one email, and write the steps down.',
+      guide: { title: "Content marketing for small business in NZ: what to publish and how often.", slug: 'content-marketing-small-business-nz' } },
+    { area: 'pipeline', text: 'AI helps us find and research the right accounts before anyone reaches out.',
+      step: 'Write your ideal customer on half a page, and let AI build a first list of fifty accounts for you to review.',
+      guide: { title: "Outbound sales automation for small business: a practical guide for NZ and Australia.", slug: 'outbound-sales-automation' } },
+    { area: 'pipeline', text: 'Every enquiry gets a fast, personal reply, and a person approves what goes out.',
+      step: 'Measure how long an enquiry waits today. Then draft the first reply with AI and approve it yourself.',
+      guide: { title: "AI marketing automation for small business: what to set up first.", slug: 'ai-marketing-automation-small-business' } },
+    { area: 'measurement', text: 'We see search, content, outbound and spend in one report that updates itself.',
+      step: 'Put your four most important numbers on one page that refreshes without anyone building it.',
+      guide: { title: "How do you build a live marketing report with Claude Code?", slug: 'live-marketing-report-claude-code' } },
+    { area: 'measurement', text: 'We can show what our AI work returns in time saved, leads or revenue.',
+      step: 'Record a baseline for one AI job before it grows: the hours, the cost and the result.',
+      guide: { title: "How much does AI marketing cost in Australia and New Zealand? (2026)", slug: 'ai-marketing-cost-australia-new-zealand' } },
+    { area: 'team', text: 'Our marketers are trained to use AI well, and they know which tools are approved.',
+      step: 'Publish a short list of approved tools, and run a one-hour session on using them well.',
+      guide: { title: "AI for marketers: what to hand to AI, and what to keep.", slug: 'ai-for-marketers' } },
+    { area: 'team', text: 'We have clear rules for customer data, brand claims and what AI may publish without review.',
+      step: 'Write one page of rules: what data AI may see, which claims need a source, and what a person must approve.',
+      guide: { title: "AI marketing and privacy law in NZ and Australia: what your provider must do with your data.", slug: 'ai-marketing-privacy-law-nz-australia' } }
+  ];
+
+  /* The scale every statement is answered on. The index is the stored digit. */
+  var SCALE = [
+    { label: 'Not yet', points: 0 }, { label: 'Started', points: 1 }, { label: 'For some of our work', points: 2 },
+    { label: 'Across our marketing', points: 3 }, { label: 'Measured and improving', points: 4 }, { label: 'Not sure', points: 0 }
+  ];
+  var NOT_SURE = 5;
+
+  /* Context questions: asked first, never scored */
+  var CONTEXT = [
+    { id: 'team', text: 'How many people work in your marketing team?', options: ['Just me', '2 to 5', '6 to 15', '16 to 50', 'More than 50'] },
+    { id: 'buyers', text: 'Who does your business sell to?', options: ['Other businesses', 'Consumers', 'Both', 'Government or non-profit'] },
+    { id: 'tools', text: 'How many AI tools does your marketing use today?', options: ['None yet', '1 to 3', '4 to 10', 'More than 10', 'Not sure'] },
+    { id: 'agents', text: 'Are AI agents doing marketing work for you today?', options: ['Not yet', 'We are testing one', 'Yes, for one job', 'Yes, for several jobs', 'Not sure'] }
+  ];
+  var NC = CONTEXT.length, TOTAL = NC + STATEMENTS.length;
+
+  var STAGES = [
+    { name: 'Exploring', min: 0, meaning: 'AI is in use in a few places. Your next step is to choose the marketing jobs it should do and give each one an owner.' },
+    { name: 'Adopting', min: 40, meaning: 'You have the foundations. Turn what works into written steps, so it runs the same way every week.' },
+    { name: 'Scaling', min: 65, meaning: 'AI is part of how your marketing runs. Your next step is to show what each job returns.' },
+    { name: 'Leading', min: 85, meaning: 'Your marketing runs on AI as a managed system. Keep measuring it, and keep a person approving what goes out.' }
+  ];
+  /* Ties go to the areas a sprint answers first */
+  var TIE = ['search', 'content', 'pipeline', 'measurement', 'strategy', 'team'];
+
+  /* The sidebar: About you, then the six areas */
+  var SECTIONS = [{ name: 'About you', from: 0, n: NC }].concat(AREAS.map(function (a, i) { return { name: a.name, from: NC + i * 2, n: 2 }; }));
+
+  var $ = function (id) { return document.getElementById(id); };
+  var main = $('main');
+  var answers = [], step = 0, busy = false;
+  for (var i = 0; i < TOTAL; i++) answers.push(-1);
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function track(event, extra) { try { var o = { event: event }; for (var k in extra || {}) o[k] = extra[k]; (window.dataLayer = window.dataLayer || []).push(o); } catch (e) {} }
+  function encode(a) { return a.map(function (v) { return v < 0 ? 'x' : String(v); }).join(''); }
+  function decode(raw) {
+    if (!raw || raw.length !== TOTAL || !/^[0-9]+$/.test(raw)) return null;
+    var a = raw.split('').map(Number);
+    for (var i = 0; i < TOTAL; i++) { if (a[i] >= (i < NC ? CONTEXT[i].options.length : SCALE.length)) return null; }
+    return a;
+  }
+  function areaOf(id) { return AREAS.filter(function (a) { return a.id === id; })[0]; }
+
+  function score(a) {
+    var scored = a.slice(NC);
+    var pts = function (i) { return SCALE[scored[i]] ? SCALE[scored[i]].points : 0; };
+    var areas = AREAS.map(function (area, ai) {
+      var s = Math.round(((pts(ai * 2) + pts(ai * 2 + 1)) / 8) * 100);
+      return { area: area, score: s, reading: area.readings[s < 50 ? 0 : s < 75 ? 1 : 2] };
+    });
+    var total = Math.round(areas.reduce(function (sum, x) { return sum + x.score; }, 0) / areas.length);
+    var stage = STAGES[0];
+    STAGES.forEach(function (s) { if (total >= s.min) stage = s; });
+    var priorities = STATEMENTS.map(function (s, i) { return { s: s, p: pts(i), o: TIE.indexOf(s.area) }; })
+      .sort(function (x, y) { return x.p - y.p || x.o - y.o; }).slice(0, 3).map(function (x) { return x.s; });
+    var weakest = areas.slice().sort(function (x, y) { return x.score - y.score || TIE.indexOf(x.area.id) - TIE.indexOf(y.area.id); })[0].area;
+    return { score: total, stage: stage, areas: areas, priorities: priorities, weakest: weakest,
+      notSure: scored.filter(function (v) { return v === NOT_SURE; }).length };
+  }
+
+  /* ---- The check ---- */
+  function sectionAt(s) { for (var i = SECTIONS.length - 1; i >= 0; i--) if (s >= SECTIONS[i].from) return i; return 0; }
+
+  function renderStep(focus) {
+    var isContext = step < NC;
+    var q = isContext ? CONTEXT[step] : STATEMENTS[step - NC];
+    var opts = isContext ? q.options : SCALE.map(function (s) { return s.label; });
+    var si = sectionAt(step), sec = SECTIONS[si];
+    $('rcSection').textContent = sec.name;
+    $('rcStep').textContent = isContext ? (step + 1) + ' of ' + NC : (step - NC + 1) + ' of ' + STATEMENTS.length;
+    $('rcBar').style.width = Math.round((step / TOTAL) * 100) + '%';
+    $('rcQ').textContent = q.text;
+    $('rcHint').textContent = 'Press 1 to ' + opts.length + ' to answer';
+    $('rcBack').disabled = step === 0;
+    $('rcOpts').innerHTML = opts.map(function (label, i) {
+      var sel = answers[step] === i;
+      return '<button type="button" role="radio" aria-checked="' + sel + '" class="rc-opt' + (sel ? ' is-sel' : '') +
+        (!isContext && i === NOT_SURE ? ' rc-opt--unsure' : '') + '" data-i="' + i + '"><kbd aria-hidden="true">' + (i + 1) + '</kbd><span>' + esc(label) + '</span></button>';
+    }).join('');
+    var done = answers.filter(function (v) { return v >= 0; }).length;
+    $('rcCount').textContent = done + ' of ' + TOTAL + ' answered';
+    $('rcSide').innerHTML = SECTIONS.map(function (s, i) {
+      var n = 0; for (var k = s.from; k < s.from + s.n; k++) if (answers[k] >= 0) n++;
+      return '<li class="' + (i === si ? 'is-on' : n === s.n ? 'is-done' : '') + '"' + (i === si ? ' aria-current="step"' : '') + '>' + esc(s.name) + '<span>' + n + '/' + s.n + '</span></li>';
+    }).join('');
+    if (focus) $('rcQ').focus({ preventScroll: true });
+  }
+
+  function begin() {
+    if (main.getAttribute('data-phase') === 'intro') {
+      main.setAttribute('data-phase', 'check');
+      track('readiness_start');
+    }
+    window.scrollTo(0, 0);
+    renderStep(true);
+  }
+
+  function answer(i) {
+    if (busy) return;
+    var max = step < NC ? CONTEXT[step].options.length : SCALE.length;
+    if (i < 0 || i >= max) return;
+    if (main.getAttribute('data-phase') === 'intro') { main.setAttribute('data-phase', 'check'); track('readiness_start'); window.scrollTo(0, 0); }
+    answers[step] = i; busy = true;
+    renderStep(false);
+    setTimeout(function () {
+      busy = false;
+      if (step < TOTAL - 1) { step++; renderStep(true); }
+      else { showResult(true); }
+    }, 260);
+  }
+
+  $('rcOpts').addEventListener('click', function (e) {
+    var b = e.target.closest('.rc-opt'); if (b) answer(parseInt(b.getAttribute('data-i'), 10));
+  });
+  $('rcBack').addEventListener('click', function () { if (step > 0 && !busy) { step--; renderStep(true); } });
+  document.addEventListener('keydown', function (e) {
+    if (main.getAttribute('data-phase') !== 'check' || e.metaKey || e.ctrlKey || e.altKey) return;
+    if (/^(INPUT|TEXTAREA|SELECT)$/.test((e.target.tagName || ''))) return;
+    if (/^[1-6]$/.test(e.key)) { e.preventDefault(); answer(parseInt(e.key, 10) - 1); }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rc-start]'), function (a) {
+    a.addEventListener('click', function (e) { e.preventDefault(); begin(); });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-rc-again]'), function (b) {
+    b.addEventListener('click', function () {
+      for (var i = 0; i < TOTAL; i++) answers[i] = -1;
+      step = 0; history.pushState(null, '', PATH);
+      $('result').hidden = true; $('report').hidden = true;
+      main.setAttribute('data-phase', 'check'); window.scrollTo(0, 0); renderStep(true);
+    });
+  });
+
+  /* ---- The free result ---- */
+  function showResult(push) {
+    var r = score(answers);
+    if (push) { history.pushState(null, '', PATH + '?a=' + encode(answers)); track('readiness_complete', { readiness_score: r.score, readiness_stage: r.stage.name }); }
+    $('res-stage').textContent = r.stage.name + '.';
+    $('resScore').textContent = r.score;
+    $('resMeaning').textContent = r.stage.meaning;
+    $('resBars').innerHTML = r.areas.map(function (x) {
+      return '<div class="rc-bar"><span>' + esc(x.area.name) + '</span><b>' + x.score + '</b><i></i></div>';
+    }).join('');
+    var ns = $('resNotSure');
+    ns.hidden = r.notSure === 0;
+    ns.textContent = r.notSure ? 'You answered Not sure ' + (r.notSure === 1 ? 'once' : r.notSure + ' times') + '. Finding those answers is a good first step, since a team can improve only what it can see.' : '';
+    $('gatePeek').innerHTML = r.priorities.map(function (p) { return '<li>' + esc(p.step) + '</li>'; }).join('');
+    $('report').hidden = true; $('result').hidden = false;
+    main.setAttribute('data-phase', 'result'); window.scrollTo(0, 0);
+    requestAnimationFrame(function () { requestAnimationFrame(function () {
+      Array.prototype.forEach.call($('resBars').querySelectorAll('.rc-bar i'), function (el, i) { el.style.setProperty('--w', r.areas[i].score + '%'); });
+    }); });
+    $('res-stage').focus({ preventScroll: true });
+  }
+
+  /* ---- The email form ---- */
+  var EMAIL = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/;
+  var opened = Date.now();
+  $('gateForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var email = $('gateEmail').value.trim(), status = $('gateStatus');
+    if (!EMAIL.test(email)) { status.textContent = 'Please enter your email address, for example you@company.co.nz.'; $('gateEmail').focus(); return; }
+    status.textContent = '';
+    var r = score(answers), link = ORIGIN + PATH + '?a=' + encode(answers) + '&view=report';
+    /* A filled honeypot or a submit inside three seconds is a robot: show the report, send nothing */
+    if (!$('gateRole').value && Date.now() - opened > 3000) {
+      var body = {
+        _subject: 'AI marketing readiness: ' + r.score + '/100 (' + r.stage.name + ') from ' + email,
+        _template: 'table', email: email, Score: r.score + ' out of 100', Stage: r.stage.name,
+        Areas: r.areas.map(function (x) { return x.area.name + ' ' + x.score; }).join(', '),
+        'Weakest area': r.weakest.name, Report: link
+      };
+      CONTEXT.forEach(function (q, i) { body[q.text] = q.options[answers[i]]; });
+      try {
+        fetch('https://formsubmit.co/ajax/' + TO, { method: 'POST', keepalive: true,
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(body) }).catch(function () {});
+      } catch (err) {}
+      track('readiness_report', { readiness_score: r.score, readiness_stage: r.stage.name });
+    }
+    history.pushState(null, '', PATH + '?a=' + encode(answers) + '&view=report');
+    showReport();
+  });
+
+  /* ---- The report ---- */
+  function showReport() {
+    var r = score(answers);
+    $('repDate').textContent = 'AI marketing readiness check, ' + new Date().toLocaleDateString('en-NZ', { day: 'numeric', month: 'long', year: 'numeric' });
+    $('repScore').textContent = r.score;
+    $('repStage').textContent = r.stage.name + '.';
+    $('repMeaning').textContent = r.stage.meaning;
+    $('repPrios').innerHTML = r.priorities.map(function (p, i) {
+      return '<li class="rc-pane rc-prio"><span class="rc-prio__n">0' + (i + 1) + '</span><p class="rc-prio__area">' + esc(areaOf(p.area).name) + '</p>' +
+        '<p class="rc-prio__step">' + esc(p.step) + '</p>' +
+        '<p class="rc-prio__guide">Guide: <a class="text-link" href="/blog/' + p.guide.slug + '?' + UTM + '">' + esc(p.guide.title) + '</a></p></li>';
+    }).join('');
+    $('repAreas').innerHTML = r.areas.map(function (x) {
+      return '<div class="rc-area"><div class="rc-area__head"><span>' + esc(x.area.name) + '</span><b>' + x.score + '</b><i style="--w:' + x.score + '%"></i></div><p>' + esc(x.reading) + '</p></div>';
+    }).join('');
+    var w = r.weakest;
+    $('repStart').innerHTML = '<p class="rc-start__k">Where I would start</p>' +
+      '<p class="rc-start__t">Your lowest area is ' + esc(w.name.charAt(0).toLowerCase() + w.name.slice(1)).replace(/^aI /, 'AI ') + ', so that is the first system to build.</p>' +
+      '<p class="rc-start__l"><a class="text-link" href="' + w.sprint.url + (w.sprint.url.indexOf('/sprints') === 0 ? '?' + UTM : '') + '">Start at ' + esc(w.sprint.say) + '</a></p>';
+    $('result').hidden = true; $('report').hidden = false;
+    main.setAttribute('data-phase', 'report'); window.scrollTo(0, 0);
+    $('rep-title').focus({ preventScroll: true });
+  }
+  $('repPrint').addEventListener('click', function () { window.print(); });
+  $('repCopy').addEventListener('click', function () {
+    var b = this, url = ORIGIN + PATH + location.search;
+    var done = function () { b.textContent = 'Link copied'; setTimeout(function () { b.textContent = 'Copy the link'; }, 2200); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { window.prompt('Copy this link', url); });
+    else window.prompt('Copy this link', url);
+  });
+
+  /* ---- Open from the address ---- */
+  function route() {
+    var p = new URLSearchParams(location.search), saved = decode(p.get('a'));
+    if (saved) {
+      answers = saved; step = TOTAL - 1;
+      if (p.get('view') === 'report') showReport(); else showResult(false);
+    } else {
+      $('result').hidden = true; $('report').hidden = true;
+      if (main.getAttribute('data-phase') !== 'check') main.setAttribute('data-phase', 'intro');
+    }
+    renderStep(false);
+  }
+  window.addEventListener('popstate', function () {
+    if (!new URLSearchParams(location.search).get('a')) { main.setAttribute('data-phase', 'intro'); step = 0; for (var i = 0; i < TOTAL; i++) answers[i] = -1; }
+    route();
+  });
+  route();
+})();
+</script>
+<footer class="site-footer">
+  <div class="site-footer__inner">
+    <div class="site-footer__person">
+      <img class="site-footer__avatar" src="/assets/amber-lan-avatar.webp?v=5" width="56" height="56" alt="Amber Lan" loading="lazy" decoding="async">
+      <div>
+        <p class="site-footer__name"><a href="/about">Amber Lan</a></p>
+        <p class="site-footer__role">AI marketing engineer, Auckland</p>
+        <p class="site-footer__note">I rebuild marketing functions around AI agents, working with the teams who run them.</p>
+        <a class="site-footer__cta" href="/contact">Work with me</a>
+      </div>
+    </div>
+    <nav class="site-footer__links" aria-label="Footer">
+      <a href="/ai-marketing-services/">Services</a>
+      <a href="/sprints/">How it works</a>
+      <a href="/work">Work</a>
+      <a href="/blog/">Guides</a>
+      <a href="/templates/">Free templates</a>
+      <a href="/about">About</a>
+      <a href="/manifesto">Manifesto</a>
+      <a href="/dot">The dot</a>
+    </nav>
+  </div>
+  <div class="site-footer__bar">
+    <span class="site-footer__legal"><a class="site-footer__brand" href="/" aria-label="Amber Lan home"><img class="site-footer__mark" src="/assets/flowai-mark.svg?v=2" width="18" height="18" alt="" aria-hidden="true"><span class="site-footer__wm">Amber Lan</span></a><span>&copy; 2026 Flow AI Limited, trading as Amber Lan. Auckland, New Zealand.</span><a href="tel:+642102263108">021 0226 3108</a><a href="/privacy">Privacy</a></span>
+    <span class="site-footer__social">
+      <a href="https://www.linkedin.com/in/amberlan/" target="_blank" rel="noopener me" aria-label="Amber Lan on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+      <a href="https://github.com/Amberlanqinyun" target="_blank" rel="noopener me" aria-label="Amber Lan on GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+      <a href="mailto:amber.lan.growth.digital@gmail.com" aria-label="Email Amber Lan" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
