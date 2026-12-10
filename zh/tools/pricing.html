@@ -77,10 +77,10 @@
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/site-header.css">
-<link rel="stylesheet" href="/assets/site-footer.css?v=2">
-<link rel="stylesheet" href="/assets/motion.css">
+<link rel="stylesheet" href="/assets/site.css?v=40">
+<link rel="stylesheet" href="/assets/site-header.css?v=40">
+<link rel="stylesheet" href="/assets/site-footer.css?v=40">
+<link rel="stylesheet" href="/assets/motion.css?v=40">
 <script src="/assets/motion.js" defer></script>
 <style>
   /* Page rules only. Tokens, type, buttons and sections come from /assets/site.css. */
@@ -92,7 +92,7 @@
 
   /* Inputs: label above, hairline field */
   .nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1.25rem 1.5rem; }
-  .num label { display: block; margin-bottom: 0.5rem; color: var(--soft); font-size: 13px; font-weight: 500; }
+  .num label { display: block; margin-bottom: 0.5rem; color: var(--soft); font-size: 14px; font-weight: 500; }
   .num input {
     width: 100%; padding: 0.85rem 1rem;
     border: 1px solid var(--hair-strong); border-radius: var(--radius); background: var(--surface);
@@ -101,7 +101,7 @@
     transition: border-color 180ms ease;
   }
   .num input::-webkit-outer-spin-button, .num input::-webkit-inner-spin-button { -webkit-appearance: none; margin: 0; }
-  .num input::placeholder { color: var(--soft); font-size: 1rem; font-weight: 400; letter-spacing: 0; }
+  .num input::placeholder { color: var(--soft); font-size: 1.0625rem; font-weight: 400; letter-spacing: 0; }
   .num input:focus { outline: none; }
   .num.focus input { border-color: var(--fg); }
 
@@ -111,9 +111,9 @@
   .dials2 .dial { margin-top: 0; }
   @media (max-width: 640px) { .dials2 { grid-template-columns: 1fr; } }
   .dl { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; }
-  .dn { color: var(--fg); font-size: 14px; font-weight: 600; }
+  .dn { color: var(--fg); font-size: 15px; font-weight: 600; }
   .dv { color: var(--fg); font-size: 1.15rem; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .dd { margin-top: 0.6rem; color: var(--soft); font-size: 13.5px; line-height: 1.55; }
+  .dd { margin-top: 0.6rem; color: var(--soft); font-size: 14px; line-height: 1.55; }
   input[type=range] { width: 100%; height: 2px; margin: 1.1rem 0 0.25rem; appearance: none; -webkit-appearance: none; border-radius: var(--pill); background: var(--hair-strong); outline: none; }
   input[type=range]::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border: 0; border-radius: 50%; background: var(--accent); cursor: pointer; transition: transform 200ms var(--ease); }
   input[type=range]::-moz-range-thumb { width: 20px; height: 20px; border: 0; border-radius: 50%; background: var(--accent); cursor: pointer; }
@@ -126,8 +126,8 @@
   .stat { padding: 0 1.5rem; border-left: 1px solid var(--hair); }
   .stat:first-child { padding-left: 0; border-left: 0; }
   .stat .sv { color: var(--fg); font-size: clamp(1.6rem, 2.4vw, 2rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; font-variant-numeric: tabular-nums; }
-  .stat .sk { margin-top: 0.35rem; color: var(--soft); font-size: 13px; }
-  .cavt { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--hair); color: var(--muted); font-size: 14.5px; line-height: 1.6; text-wrap: pretty; }
+  .stat .sk { margin-top: 0.35rem; color: var(--soft); font-size: 14px; }
+  .cavt { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--hair); color: var(--muted); font-size: 15px; line-height: 1.6; text-wrap: pretty; }
   .cavt b { color: var(--fg); font-weight: 600; }
   .readout.calc .cavt { margin-top: 0; padding-top: 0; border-top: 0; }
   @media (max-width: 640px) {
@@ -139,17 +139,17 @@
   /* Chart: Cream at varying density, one Amber optimum */
   .chartbox { position: relative; }
   .chartbox svg { display: block; width: 100%; height: auto; font-family: var(--font); }
-  .tip { position: absolute; z-index: 5; display: none; padding: 0.7rem 0.9rem; border-radius: var(--radius); background: var(--fg); color: var(--ink); font-size: 12px; line-height: 1.6; white-space: nowrap; pointer-events: none; }
+  .tip { position: absolute; z-index: 5; display: none; padding: 0.7rem 0.9rem; border-radius: var(--radius); background: var(--fg); color: var(--ink); font-size: 13px; line-height: 1.6; white-space: nowrap; pointer-events: none; }
   .tip b { color: var(--ink); font-weight: 700; }
   .tip .tk { color: rgba(14, 14, 13, 0.6); }
-  .keys { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; margin-top: 1rem; color: var(--soft); font-size: 12.5px; font-weight: 500; }
+  .keys { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1.5rem; margin-top: 1rem; color: var(--soft); font-size: 13px; font-weight: 500; }
   .keys span { display: inline-flex; align-items: center; gap: 0.5rem; }
   .keys i.ln { display: inline-block; width: 24px; border-top: 3px solid var(--fg); }
   .keys i.dsh { display: inline-block; width: 24px; border-top: 2px dashed var(--soft); }
 
   .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--hair); }
   .kpi .v { color: var(--fg); font-size: clamp(1.4rem, 2vw, 1.75rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.15; font-variant-numeric: tabular-nums; }
-  .kpi .k { margin-top: 0.35rem; color: var(--soft); font-size: 13px; line-height: 1.5; }
+  .kpi .k { margin-top: 0.35rem; color: var(--soft); font-size: 14px; line-height: 1.5; }
   .kpi.on .k { color: var(--muted); }
   @media (max-width: 720px) { .kpis { grid-template-columns: 1fr 1fr; } }
 
@@ -159,26 +159,26 @@
   .corr .hero { padding: 1.5rem 0; }
   .crow .cp { color: var(--fg); font-size: 1.25rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.3; font-variant-numeric: tabular-nums; }
   .crow.hero .cp { color: var(--accent); }
-  .crow .cb h3 { font-size: 1.05rem; }
-  .crow .cb p { margin-top: 0.35rem; color: var(--muted); font-size: 14.5px; line-height: 1.55; text-wrap: pretty; }
+  .crow .cb h3 { font-size: 1.125rem; }
+  .crow .cb p { margin-top: 0.35rem; color: var(--muted); font-size: 15px; line-height: 1.55; text-wrap: pretty; }
   @media (max-width: 640px) { .crow { grid-template-columns: 1fr; } }
 
   /* References */
-  .ref { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 1rem; padding: 1.25rem 0; border-top: 1px solid var(--hair); color: var(--muted); font-size: 15px; line-height: 1.6; }
+  .ref { display: grid; grid-template-columns: 2rem minmax(0, 1fr); gap: 1rem; padding: 1.25rem 0; border-top: 1px solid var(--hair); color: var(--muted); font-size: 16px; line-height: 1.6; }
   .ref:last-child { border-bottom: 1px solid var(--hair); }
   .ref .rn { color: var(--soft); font-weight: 600; font-variant-numeric: tabular-nums; }
   .ref b { color: var(--fg); font-weight: 600; }
-  .ref .cite { display: block; margin-top: 0.35rem; color: var(--soft); font-size: 13px; }
+  .ref .cite { display: block; margin-top: 0.35rem; color: var(--soft); font-size: 14px; }
   .note { margin-top: 2rem; text-align: center; }
 
   @media (prefers-reduced-motion: reduce) { .num input, input[type=range]::-webkit-slider-thumb { transition: none; } }
 </style>
 <link rel="preload" href="/fonts/google-sans-flex-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/claude.css?v=14">
-<link rel="stylesheet" href="/assets/highend.css?v=11">
-<link rel="stylesheet" href="/assets/liquid.css?v=1">
+<link rel="stylesheet" href="/assets/claude.css?v=40">
+<link rel="stylesheet" href="/assets/highend.css?v=40">
+<link rel="stylesheet" href="/assets/liquid.css?v=40">
 <script src="/assets/liquid.js?v=2" defer></script>
-<link rel="stylesheet" href="/assets/glass.css?v=25">
+<link rel="stylesheet" href="/assets/glass.css?v=40">
 <script src="/assets/glass.js?v=3" defer></script>
 <script>document.documentElement.className += ' has-nav';</script>
 <script src="/assets/nav.js?v=1" defer onerror="document.documentElement.classList.remove('has-nav')"></script>

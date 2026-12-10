@@ -56,7 +56,7 @@
 /* ---- Tag: the eyebrow, in the mono annotation layer, no pill --------- */
 .tag, .eyebrow.tag { display: inline; padding: 0; border: 0; background: none; border-radius: 0; min-height: 0; }
 .tag::before { content: none; }
-.tag-sm { font-family: var(--mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
+.tag-sm { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
 .part > .tag { display: block; margin-bottom: var(--s-4); }
 
 /* ---- Scroll-fill: type lights up in reading order.
@@ -186,7 +186,7 @@
 .system__arcs li {
   position: absolute; transform: translate(-50%, -50%);
   padding: 3px 10px; background: var(--bg);
-  color: var(--soft); font-family: var(--mono); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;
+  color: var(--soft); font-family: var(--mono); font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; white-space: nowrap;
 }
 
 .system__agents li {
@@ -210,7 +210,7 @@
 .system__agents li.is-left::before { left: auto; right: 0; }
 .system__agents li.is-top::before, .system__agents li.is-bottom::before, .system__agents li.is-core::before { left: 50%; translate: -50% 0; }
 .system__agents li.is-active::before { opacity: 1; bottom: calc(-1 * var(--drop)); width: max(100%, var(--card-w)); }
-.system__agents li .small { display: none; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; }
+.system__agents li .small { display: none; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; }
 .system__agents li b { transition: color 320ms ease; display: inline-flex; align-items: center; gap: 0.5em; color: var(--fg); font-size: var(--t-label); font-weight: 500; white-space: nowrap; }
 .system__agents li p {
   position: absolute; top: 100%; left: 13px; width: calc(var(--card-w) - 26px); margin: 0; padding-top: 2px;

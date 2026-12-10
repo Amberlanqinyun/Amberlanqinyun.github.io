@@ -7,7 +7,7 @@
   border-top: 1px solid rgba(250, 248, 243, 0.1);
   background: #0e0e0d;
   color: rgba(250, 248, 243, 0.58);
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.55;
 }
 .site-footer a { color: inherit; text-decoration: none; transition: color 160ms ease; }
@@ -26,8 +26,8 @@
 
 .site-footer__person { display: flex; gap: 1.1rem; align-items: flex-start; }
 .site-footer__avatar { width: 56px; height: 56px; flex: none; border-radius: 50%; object-fit: cover; background: #f3eee2; }
-.site-footer__name { color: #faf8f3; font-size: 17px; font-weight: 500; line-height: 1.3; }
-.site-footer__role { margin-top: 2px; font-size: 14px; color: rgba(250, 248, 243, 0.56); }
+.site-footer__name { color: #faf8f3; font-size: 18px; font-weight: 500; line-height: 1.3; }
+.site-footer__role { margin-top: 2px; font-size: 15px; color: rgba(250, 248, 243, 0.56); }
 .site-footer__note { margin-top: 0.85rem; max-width: 34ch; color: rgba(250, 248, 243, 0.72); }
 .site-footer__cta {
   display: inline-block; margin-top: 1.1rem; color: #faf8f3 !important;
@@ -47,7 +47,7 @@
   padding: 1.4rem 0 2rem;
   border-top: 1px solid rgba(250, 248, 243, 0.08);
   display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem;
-  font-size: 13.5px; color: rgba(250, 248, 243, 0.56);
+  font-size: 14px; color: rgba(250, 248, 243, 0.56);
 }
 .site-footer__legal { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; }
 .site-footer__brand { display: inline-flex; align-items: center; gap: 0.5rem; color: #faf8f3 !important; font-weight: 500; }
