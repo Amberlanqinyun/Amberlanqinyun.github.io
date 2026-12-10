@@ -241,7 +241,7 @@
   },
   "zh/contact.html": {
     "source": "contact.html",
-    "sha": "f769b64d9668"
+    "sha": "b453f7515588"
   },
   "zh/dot.html": {
     "source": "dot.html",
@@ -257,7 +257,7 @@
   },
   "zh/privacy.html": {
     "source": "privacy.html",
-    "sha": "0a65a77b3f42"
+    "sha": "faf5d7843c71"
   },
   "zh/skills/index.html": {
     "source": "skills/index.html",
@@ -289,23 +289,23 @@
   },
   "zh/templates/ai-citability.html": {
     "source": "templates/ai-citability.html",
-    "sha": "a0fc1296d89f"
+    "sha": "7ee7f3958b6e"
   },
   "zh/templates/ai-crawler-check.html": {
     "source": "templates/ai-crawler-check.html",
-    "sha": "22fc163bfbf8"
+    "sha": "03dbb8800b71"
   },
   "zh/templates/brand-dna.html": {
     "source": "templates/brand-dna.html",
-    "sha": "7afd2fde27bc"
+    "sha": "71a9bb973bc9"
   },
   "zh/templates/content-evidence-audit.html": {
     "source": "templates/content-evidence-audit.html",
-    "sha": "9fa7f18cd8be"
+    "sha": "ce67d2e57996"
   },
   "zh/templates/geo-audit.html": {
     "source": "templates/geo-audit.html",
-    "sha": "0ee4c9a58f46"
+    "sha": "e30d523ad1be"
   },
   "zh/templates/index.html": {
     "source": "templates/index.html",
@@ -313,7 +313,7 @@
   },
   "zh/templates/reddit-opportunities.html": {
     "source": "templates/reddit-opportunities.html",
-    "sha": "1efd3fe1768e"
+    "sha": "ff2a3efd0bd6"
   },
   "zh/tools/ai-marketing-readiness.html": {
     "source": "tools/ai-marketing-readiness.html",
@@ -321,11 +321,11 @@
   },
   "zh/tools/benchmark.html": {
     "source": "tools/benchmark.html",
-    "sha": "aeca5bfafe8e"
+    "sha": "4250b1a59cd3"
   },
   "zh/tools/decision-map.html": {
     "source": "tools/decision-map.html",
-    "sha": "ad4111eeed34"
+    "sha": "a34fa9c933bb"
   },
   "zh/tools/pricing.html": {
     "source": "tools/pricing.html",
@@ -341,7 +341,7 @@
   },
   "zh/work/enterprise-gtm.html": {
     "source": "work/enterprise-gtm.html",
-    "sha": "d7dcc47c40a4"
+    "sha": "c7b8e414a989"
   },
   "zh/work/geo-seo-toolkit.html": {
     "source": "work/geo-seo-toolkit.html",
@@ -349,6 +349,6 @@
   },
   "zh/work/six-month-marketing-function.html": {
     "source": "work/six-month-marketing-function.html",
-    "sha": "14223ec4133a"
+    "sha": "90ea799ab143"
   }
 }

@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="/assets/site-header.css?v=40">
 <link rel="stylesheet" href="/assets/site-footer.css?v=40">
 <link rel="stylesheet" href="/assets/motion.css?v=40">
-<script src="/assets/motion.js" defer></script>
+<script src="/assets/motion.js?v=3" defer></script>
 <style>
   /* Page rules only. Everything this page documents is rendered with the real classes from /assets/site.css. */
   .doc { width: min(100%, 52rem); margin: clamp(3rem, 6vw, 4.5rem) auto 0; text-align: left; }
@@ -89,7 +89,7 @@
 <link rel="stylesheet" href="/assets/highend.css?v=40">
 <link rel="stylesheet" href="/assets/liquid.css?v=40">
 <script src="/assets/liquid.js?v=2" defer></script>
-<link rel="stylesheet" href="/assets/glass.css?v=40">
+<link rel="stylesheet" href="/assets/glass.css?v=41">
 <script src="/assets/glass.js?v=3" defer></script>
 <script>document.documentElement.className += ' has-nav';</script>
 <script src="/assets/nav.js?v=1" defer onerror="document.documentElement.classList.remove('has-nav')"></script>
@@ -202,19 +202,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="doc">
         <div class="spec">
           <h1>One engineer. Your whole marketing function.</h1>
-          <p class="meta">Display <code>h1</code><br>700 · tracking -0.04em · line-height 1.02<br><code>--display</code> clamp(2.5rem, 5.2vw, 4.75rem)</p>
+          <p class="meta">Display <code>h1</code><br>700 · tracking -0.04em · line-height 1.02<br><code>--display</code> clamp(2.75rem, 5.6vw, 5.25rem)</p>
         </div>
         <div class="spec">
           <h2>Every engagement opens with a sprint.</h2>
-          <p class="meta">Headline <code>h2</code><br>700 · tracking -0.04em · sentence case<br><code>--h2</code> clamp(2rem, 4.2vw, 3.5rem)</p>
+          <p class="meta">Headline <code>h2</code><br>700 · tracking -0.04em · sentence case<br><code>--h2</code> clamp(2.125rem, 3.9vw, 3.5rem)</p>
         </div>
         <div class="spec">
           <h3>Positioning</h3>
-          <p class="meta">Subhead <code>h3</code><br>600 · tracking -0.02em<br><code>--h3</code> clamp(1.15rem, 1.5vw, 1.35rem)</p>
+          <p class="meta">Subhead <code>h3</code><br>600 · tracking -0.02em<br><code>--h3</code> clamp(1.3125rem, 1.75vw, 1.5625rem)</p>
         </div>
         <div class="spec">
           <p class="lead">Search, content, outbound and reporting, rebuilt as one marketing function that compounds.</p>
-          <p class="meta">Lead <code>.lead</code><br>300 · line-height 1.5 · max 36ch<br><code>--lead</code> clamp(1.125rem, 1.4vw, 1.375rem)</p>
+          <p class="meta">Lead <code>.lead</code><br>300 · line-height 1.5 · max 36ch<br><code>--lead</code> clamp(1.125rem, 1.4vw, 1.3125rem)</p>
         </div>
         <div class="spec">
           <p class="body">Body text is Cream at 68 percent, 17px, line-height 1.6. <strong>Strong</strong> steps up to full Cream at 600.</p>
@@ -298,8 +298,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <tbody>
             <tr><td>--radius</td><td>12px</td><td>Panels, inputs, image plates, swatches.</td></tr>
             <tr><td>--pill</td><td>999px</td><td>Buttons, slider tracks, progress tracks. Nothing else invents a radius.</td></tr>
-            <tr><td>--ease</td><td>cubic-bezier(0.16, 1, 0.3, 1)</td><td>The only easing curve on the site.</td></tr>
-            <tr><td>Reveal</td><td>680ms · translateY 16px to 0</td><td>Content enters once on scroll, staggered 65ms per card.</td></tr>
+            <tr><td>--ease</td><td>cubic-bezier(0.16, 1, 0.3, 1)</td><td>The curve for hover and small state changes.</td></tr>
+            <tr><td>Reveal</td><td>opacity 600ms · rise 28px over 1100ms</td><td>Content below the first screen enters once, when it is on screen. Things that arrive together cascade 70ms apart. One engine, <code>motion.js</code>, runs it on every page.</td></tr>
+            <tr><td>--m-expo</td><td>cubic-bezier(0.19, 1, 0.22, 1)</td><td>The curve for reveals and for disclosures opening.</td></tr>
+            <tr><td>Pages</td><td>220ms out · 520ms in</td><td>Pages cross-fade into each other. The header holds still.</td></tr>
+            <tr><td>Hero</td><td>tied to scroll</td><td>The hero copy fades and lifts as it leaves the screen.</td></tr>
             <tr><td>Button</td><td>200ms transform · 180ms colour</td><td>Hover lifts 2px, or brightens 8 percent on Amber.</td></tr>
             <tr><td>:active</td><td>translateY(1px) scale(0.98)</td><td>Every button and option presses. Every focusable element shows the Amber ring.</td></tr>
             <tr><td>Reduced motion</td><td>transition: none</td><td>Reveals and transitions switch off; nothing stays hidden.</td></tr>

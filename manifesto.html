@@ -66,7 +66,7 @@
   .rules b { font-weight: 500; }
   .system { margin-top: var(--space-block); }
 </style>
-<script src="/assets/motion.js" defer></script>
+<script src="/assets/motion.js?v=3" defer></script>
 <script src="/assets/dotfield.js?v=11" defer></script>
 <script src="/assets/alive.js?v=8" defer></script>
 <script src="/assets/visual.js?v=1" defer></script>
@@ -75,7 +75,7 @@
 <link rel="stylesheet" href="/assets/highend.css?v=40">
 <link rel="stylesheet" href="/assets/liquid.css?v=40">
 <script src="/assets/liquid.js?v=2" defer></script>
-<link rel="stylesheet" href="/assets/glass.css?v=40">
+<link rel="stylesheet" href="/assets/glass.css?v=41">
 <script src="/assets/glass.js?v=3" defer></script>
 <script>document.documentElement.className += ' has-nav';</script>
 <script src="/assets/nav.js?v=1" defer onerror="document.documentElement.classList.remove('has-nav')"></script>
@@ -290,35 +290,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </main>
 
   <script>
-    (function () {
-      var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      if (reduceMotion || !('IntersectionObserver' in window)) return;
-
-      var items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-      items.forEach(function (item) {
-        if (item.getBoundingClientRect().top > window.innerHeight * 1.35) {
-          item.classList.add('is-hidden');
-        }
-      });
-
-      var observer = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          entry.target.classList.remove('is-hidden');
-          observer.unobserve(entry.target);
-        });
-      }, { rootMargin: '0px 0px 35% 0px', threshold: 0 });
-
-      items.forEach(function (item) {
-        if (item.classList.contains('is-hidden')) observer.observe(item);
-      });
-
-      window.setTimeout(function () {
-        items.forEach(function (item) { item.classList.remove('is-hidden'); });
-        observer.disconnect();
-      }, 2500);
-    }());
-  </script>
+</script>
 <footer class="site-footer">
   <div class="site-footer__inner">
     <div class="site-footer__person">
