@@ -21,7 +21,6 @@
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var supported = 'IntersectionObserver' in window;
-  var STAGGER_CAP = 8; // stop compounding delay after this many siblings
 
   /* ---------- images ---------- */
 
@@ -50,145 +49,162 @@
     });
   }
 
-  /* ---------- shared helpers ---------- */
+  /* ---------- one reveal engine (10 Dec 2026) ----------
+     Every page runs the same rules, measured from claude.com:
+     content rises 28px while it fades (opacity 0.6s, travel 1.1s on an
+     expo-out curve), it starts when it is actually on screen, and things
+     that arrive together cascade 70ms apart.
 
-  function isGridLike(el) {
-    if (el.children.length < 2) return false;
+     Units come from three places:
+       .reveal            authored blocks (hidden with .is-hidden)
+       cards inside them  children of a grid or flex row, found here
+       auto rows          pages with no .reveal at all
+
+     Only content below the first screen is ever hidden, so nothing that
+     has already painted flickers, and nothing is hidden without this
+     script. Printing shows everything. */
+
+  var SKIP = '.fig, figure, svg, form, nav, table, details, .demo, .system, .rc-faces, .ticker, ' +
+             '.hero, .kpi, .faq, .site-footer, .site-header, [role="tablist"], [hidden], [data-motion-skip]';
+
+  function isRow(el) {
+    var n = el.children.length;
+    if (n < 2 || n > 12) return false;
     var display = window.getComputedStyle(el).display;
-    return display === 'grid' || display === 'flex';
-  }
-
-  function setStagger(el, index) {
-    el.style.setProperty('--motion-index', String(Math.min(index, STAGGER_CAP)));
-  }
-
-  /* ---------- legacy pages: stagger their existing reveals ---------- */
-
-  function enhanceLegacy() {
-    var legacy = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-    if (!legacy.length) return false;
-
-    if (!reduced) {
-      // Group siblings so each row of cards cascades rather than landing flat.
-      var groups = new Map();
-      legacy.forEach(function (el) {
-        var parent = el.parentElement;
-        if (!parent) return;
-        if (!groups.has(parent)) groups.set(parent, []);
-        groups.get(parent).push(el);
-      });
-
-      groups.forEach(function (items) {
-        if (items.length < 2) return;
-        items.forEach(function (el, i) {
-          // Additive only: the page's own transition property is untouched.
-          el.style.transitionDelay = Math.min(i, STAGGER_CAP) * 65 + 'ms';
-        });
-      });
+    if (display !== 'grid' && display !== 'flex' && display !== 'inline-flex') return false;
+    for (var i = 0; i < n; i++) {
+      var c = el.children[i];
+      if (c.classList.contains('reveal')) return false;
+      var r = c.getBoundingClientRect();
+      if (r.width < 120 || r.height < 44) return false;
     }
     return true;
   }
 
-  /* ---------- auto pages: build reveal units ---------- */
+  function findRows(root) {
+    var rows = [];
+    var pool = [root].concat(Array.prototype.slice.call(root.querySelectorAll('ul, ol, dl, div')).slice(0, 60));
+    pool.forEach(function (el) {
+      if (el.closest(SKIP)) return;
+      for (var i = 0; i < rows.length; i++) if (rows[i].contains(el)) return;
+      if (isRow(el)) rows.push(el);
+    });
+    return rows;
+  }
 
-  function collectUnits() {
+  function collectAuto() {
     var units = [];
     var sections = Array.prototype.slice.call(
       document.querySelectorAll('main section, main .hero, body > section, body > .hero')
     );
-    if (!sections.length) {
-      sections = Array.prototype.slice.call(document.querySelectorAll('section'));
-    }
+    if (!sections.length) sections = Array.prototype.slice.call(document.querySelectorAll('section'));
 
     sections.forEach(function (section) {
-      // Rows are the meaningful blocks inside a section, looking through a
-      // single .wrap container when one is present.
+      // Long-form prose is for reading: it stays still.
+      if (section.matches('.article-body, [hidden], [data-motion-skip]')) return;
       var host = section;
       var wrap = section.querySelector(':scope > .wrap');
       if (wrap) host = wrap;
-
-      var rows = Array.prototype.slice.call(host.children);
-      rows.forEach(function (row) {
+      Array.prototype.slice.call(host.children).forEach(function (row) {
         if (row.hasAttribute('data-motion-skip')) return;
-        if (isGridLike(row)) {
-          // Animate the cards, not the container, so they can cascade.
-          Array.prototype.slice.call(row.children).forEach(function (child, i) {
-            units.push({ el: child, index: i, card: true });
+        if (!row.closest(SKIP) && isRow(row)) {
+          Array.prototype.slice.call(row.children).forEach(function (child) {
+            units.push({ el: child, card: true });
           });
         } else {
-          units.push({ el: row, index: 0, card: false });
+          units.push({ el: row, card: false });
         }
       });
     });
-
-    return units.filter(function (unit) {
-      return unit.el.nodeType === 1 && unit.el.offsetParent !== null;
-    });
+    return units;
   }
 
-  function initAuto() {
-    var units = collectUnits();
+  function initReveal() {
+    var units = [];
+    var authored = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+
+    // A page that still drives .reveal itself keeps doing so.
+    if (document.querySelector('.reveal.is-hidden, .reveal.is-visible')) return;
+
+    if (authored.length) {
+      authored.forEach(function (el) {
+        units.push({ el: el, cls: true });
+        findRows(el).forEach(function (row) {
+          Array.prototype.slice.call(row.children).forEach(function (child) {
+            units.push({ el: child, card: true });
+          });
+        });
+      });
+    } else if (document.body.getAttribute('data-motion') !== 'off') {
+      units = collectAuto();
+    }
+
+    var fold = window.innerHeight;
+    units = units.filter(function (u) {
+      if (u.el.nodeType !== 1 || u.el.offsetParent === null) return false;
+      return u.el.getBoundingClientRect().top >= fold;
+    });
     if (!units.length) return;
 
-    units.forEach(function (unit) {
-      setStagger(unit.el, unit.index);
-      unit.el.setAttribute('data-motion-item', 'hidden');
-      if (unit.card) unit.el.setAttribute('data-motion-card', 'hidden');
-    });
-
-    var show = function (el) {
-      el.setAttribute('data-motion-item', 'shown');
-      el.removeAttribute('data-motion-card');
-    };
-
-    var observer = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (!entry.isIntersecting) return;
-          show(entry.target);
-          observer.unobserve(entry.target);
-        });
-      },
-      { threshold: 0, rootMargin: '0px 0px 35% 0px' }
-    );
-
-    units.forEach(function (unit) {
-      var rect = unit.el.getBoundingClientRect();
-      // Anything on screen or just below it at load reveals right away, so
-      // the first viewport is never blank.
-      if (rect.top < window.innerHeight * 1.35) {
-        window.requestAnimationFrame(function () { show(unit.el); });
-        return;
+    var byEl = new Map();
+    units.forEach(function (u) {
+      byEl.set(u.el, u);
+      if (u.cls) u.el.classList.add('is-hidden');
+      else {
+        u.el.setAttribute('data-motion-item', 'hidden');
+        if (u.card) u.el.setAttribute('data-motion-card', 'hidden');
       }
-      observer.observe(unit.el);
     });
 
-    // Failsafe: never leave content hidden. A jump (anchor link, find in
-    // page, fast scroll to the end) or two and a half seconds shows it all.
+    function show(u, order) {
+      if (u.done) return;
+      u.done = true;
+      var delay = Math.min(order, 7) * 70;
+      u.el.style.transitionDelay = delay + 'ms';
+      if (u.cls) u.el.classList.remove('is-hidden');
+      else {
+        u.el.setAttribute('data-motion-item', 'shown');
+        u.el.removeAttribute('data-motion-card');
+      }
+      // Hand the element back to its own hover transitions once it has landed.
+      window.setTimeout(function () {
+        u.el.style.transitionDelay = '';
+        if (!u.cls) u.el.removeAttribute('data-motion-item');
+      }, 1250 + delay);
+    }
+
+    var observer = new IntersectionObserver(function (entries) {
+      var batch = [];
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        observer.unobserve(entry.target);
+        batch.push({ u: byEl.get(entry.target), r: entry.boundingClientRect });
+      });
+      // Things that arrive together cascade: top to bottom, then left to right.
+      batch.sort(function (a, b) {
+        return Math.abs(a.r.top - b.r.top) > 24 ? a.r.top - b.r.top : a.r.left - b.r.left;
+      });
+      batch.forEach(function (b, i) { if (b.u) show(b.u, i); });
+    }, { threshold: 0, rootMargin: '0px 0px -9% 0px' });
+
+    units.forEach(function (u) { observer.observe(u.el); });
+
     var showAll = function () {
-      units.forEach(function (unit) { show(unit.el); });
+      units.forEach(function (u) { show(u, 0); });
       observer.disconnect();
     };
-    window.setTimeout(showAll, 2500);
-    window.addEventListener('hashchange', showAll, { once: true });
     window.addEventListener('beforeprint', showAll, { once: true });
   }
-
-  /* ---------- card hover ---------- */
 
   function start() {
     initImages();
     if (!supported || reduced) return;
-
-    var hasLegacy = enhanceLegacy();
-    if (!hasLegacy && document.body.getAttribute('data-motion') === 'auto') {
-      initAuto();
-    }
+    // Wait a frame so tabs, tickers and other page scripts have set up first:
+    // only what is really laid out below the fold gets hidden.
+    window.requestAnimationFrame(function () { window.requestAnimationFrame(initReveal); });
   }
 
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', start, { once: true });
-  } else {
-    start();
-  }
+  // Deferred scripts run before DOMContentLoaded, so this always lands after them.
+  if (document.readyState === 'complete') start();
+  else document.addEventListener('DOMContentLoaded', start, { once: true });
 }());
