@@ -98,6 +98,24 @@
   .rc-card, .rc-why { box-shadow: var(--pane-edge, none); }
 
   /* Phases: main[data-phase] decides what shows */
+  /* People around the headline: licensed portraits in small rounded tiles, each with a marketing job. */
+  .rc-intro.hero { position: relative; }
+  .rc-faces { position: absolute; inset: 0; max-width: 1560px; margin-inline: auto; pointer-events: none; z-index: 0; }
+  .rc-intro.hero > .wrap { position: relative; z-index: 1; }
+  .rc-face { position: absolute; margin: 0; animation: rc-float 9s var(--ease) infinite alternate; }
+  .rc-face:nth-child(even) { animation-duration: 11s; animation-direction: alternate-reverse; }
+  .rc-face img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 16px; border: 1px solid var(--pane-line); box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45); }
+  .rc-face figcaption { margin-top: 8px; font-size: 12px; line-height: 1.3; color: var(--tier-meta); }
+  @keyframes rc-float { from { transform: translateY(-5px); } to { transform: translateY(5px); } }
+  @media (prefers-reduced-motion: reduce) { .rc-face { animation: none; } }
+  @media (max-width: 1180px) {
+    .rc-faces { position: static; display: flex; justify-content: flex-start; gap: 10px; padding: 0 var(--gutter); margin-bottom: var(--s-5); }
+    .rc-face { position: static; width: 68px !important; animation: none; }
+    .rc-face:nth-child(n+5) { display: none; }
+    .rc-face figcaption { display: none; }
+    .rc-face img { border-radius: 12px; }
+  }
+  @media print { .rc-faces { display: none; } }
   main[data-phase="check"] .rc-intro,
   main[data-phase="result"] .rc-intro, main[data-phase="result"] .rc-check,
   main[data-phase="report"] .rc-intro, main[data-phase="report"] .rc-check, main[data-phase="report"] .rc-result { display: none; }
@@ -312,6 +330,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main id="main" data-phase="intro">
   <section class="hero centered rc-intro" aria-labelledby="rc-title">
+    <div class="rc-faces" aria-hidden="true">
+      <figure class="rc-face rc-face--1" style="left:4%;top:16%;width:132px"><img src="/assets/people/p31.webp" alt="" width="260" height="260" decoding="async"><figcaption>买家调研</figcaption></figure>
+      <figure class="rc-face rc-face--2" style="left:17%;top:44%;width:104px"><img src="/assets/people/p11.webp" alt="" width="260" height="260" decoding="async"><figcaption>活动简报</figcaption></figure>
+      <figure class="rc-face rc-face--3" style="left:3%;top:66%;width:116px"><img src="/assets/people/p05.webp" alt="" width="260" height="260" decoding="async"><figcaption>内容日历</figcaption></figure>
+      <figure class="rc-face rc-face--4" style="left:19%;top:4%;width:92px"><img src="/assets/people/p28.webp" alt="" width="260" height="260" decoding="async"><figcaption>月度报告</figcaption></figure>
+      <figure class="rc-face rc-face--5" style="right:5%;top:10%;width:124px"><img src="/assets/people/p17.webp" alt="" width="260" height="260" decoding="async"><figcaption>首次回复</figcaption></figure>
+      <figure class="rc-face rc-face--6" style="right:17%;top:40%;width:108px"><img src="/assets/people/p34.webp" alt="" width="260" height="260" decoding="async"><figcaption>搜索检查</figcaption></figure>
+      <figure class="rc-face rc-face--7" style="right:2.5%;top:55%;width:120px"><img src="/assets/people/p42.webp" alt="" width="260" height="260" decoding="async"><figcaption>发布计划</figcaption></figure>
+      <figure class="rc-face rc-face--8" style="right:20%;top:2%;width:88px"><img src="/assets/people/p01.webp" alt="" width="260" height="260" decoding="async"><figcaption>品牌语调</figcaption></figure>
+    </div>
     <div class="wrap">
       <div class="stack">
         <p class="eyebrow">免费测评 · 约四分钟</p>

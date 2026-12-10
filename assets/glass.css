@@ -1254,3 +1254,16 @@ main.cv .role-panel__win b { margin-bottom: 0.35rem; font-size: clamp(2rem, 3.4v
   text-align: left;
 }
 @media (min-width: 901px) { .contact-entity { padding-right: min(8rem, 20%); } }
+
+/* ---- People on the services grid (10 Dec 2026) -------------------------------
+   Each agent cell opens on a licensed portrait of the kind of person whose work
+   it supports; the agent's dot character sits on the photo's corner. Credits in
+   assets/people/CREDITS.md. */
+.dgrid li > .agent-ph {
+  display: block; width: 92px; height: 92px; object-fit: cover; border-radius: 18px;
+  border: 1px solid var(--pane-line); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.4);
+}
+.dgrid li > .agent-ph + .sys-ico {
+  position: relative; margin: -24px 0 var(--s-4) 68px;
+  background: #1b1b19; border-color: rgba(255, 255, 255, 0.16);
+}
