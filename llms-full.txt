@@ -5416,6 +5416,132 @@ A: Yes, for the basics. An owner can write clear answers to the questions custom
 Q: What does an AI SEO agency charge in Australia?
 A: Published 2026 guides put AI SEO for a small business at about AUD 800 to 2,000 a month, Sydney AI search tiers at AUD 1,500 to 10,000 or more a month, and AEO and GEO retainers at AUD 3,000 to 15,000 a month. Most agencies do not publish prices, so ask for a written quote.
 
+## AI marketing agency Brisbane: who offers what.
+URL: https://www.flowai.co.nz/blog/ai-marketing-agency-brisbane
+Author: Amber Lan, AI marketing engineer, Auckland
+Updated: 2026-12-11
+
+Short answer: Brisbane has three kinds of AI marketing provider: agencies built around AI from the start, such as Due North; established agencies that have added AI services, such as BFJ Digital, R6 Digital and Margin Media; and independent consultants, such as Jason Suli and Osher Digital. Two of the six publish prices.
+
+Who offers AI marketing in Brisbane?
+
+Brisbane has three kinds of AI marketing provider: agencies built around AI from the start, established agencies that have added AI services, and independent consultants who build the system and hand it over. In December 2026, six Brisbane providers met this guide's criteria, plus one on the Gold Coast and one on the Sunshine Coast.
+
+The label is used broadly, so read the type before the name. What is an AI marketing agency? explains the term, and the Australian list covers providers in other cities.
+
+How did Amber Lan build this list?
+
+This list includes a provider only when it meets three published criteria, checked against its own website on 11 December 2026. Each entry describes what the provider says it does, with a link to the page. Providers are grouped by type and are not ranked.
+
+A public website that describes the service.
+
+AI marketing services offered to businesses in Brisbane or South East Queensland, stated on that site.
+
+Public evidence of delivery: named clients, case studies, testimonials or reviews.
+
+Prices appear only where a provider publishes them. The claims quoted are the providers' own, and Amber Lan has not independently verified them. Names that appeared only in directories, with no readable site of their own, were left out. Amber Lan publishes this page and does not have a Brisbane office.
+
+Which agencies offer AI marketing in Brisbane?
+
+Six Brisbane providers met the criteria: Due North, BFJ Digital, R6 Digital, Margin Media, Jason Suli Digital Marketing and Osher Digital. The table shows what each lists on its own site.
+
+ProviderWhereTypeAI services stated on its sitePrices published
+
+Due NorthHerstonAI-native agencyCustom AI agents for web chat, email and voice, plus Google Ads, SEO and AEONo
+
+BFJ DigitalSpring HillEstablished agency adding AIAnswer engine optimisation and AI SEO, alongside SEO, web design and Google AdsNo
+
+R6 DigitalBrisbane CBDEstablished agency adding AIGenerative engine optimisation for ChatGPT, Gemini and AI-powered searchNo
+
+Margin MediaBrisbaneEstablished agency adding AISetting up and tuning HubSpot's AI toolsNo
+
+Jason Suli Digital MarketingBrisbane CBDIndependent consultantAI SEO and GEO, local SEO and Google Business Profile workSEO plans from $750 a month
+
+Osher DigitalBrisbane CBDAI consultancyAI agents and assistants, automation and integrations, sales automationBuilds from $4,000 plus GST
+
+Due North (Herston)
+
+Due North's site gives an address in Herston and describes an AI agency specialising in sales and customer service agents. It lists web chat, email and voice agents, backed by Google Ads, SEO and AEO, and says its client list is capped at 40. Case studies name Conquest Equipment and GRP Australia. No prices are published.
+
+BFJ Digital (Spring Hill)
+
+BFJ Digital's AEO page describes a Brisbane-based digital marketing agency that prepares websites to appear in AI results such as ChatGPT, Gemini and Claude. The page says the agency has been in business for 18 years and covers AEO strategy, content and measuring AI traffic. Its contact page gives an office on Upper Edward Street, Spring Hill, and its home page shows 98 reviews. No prices are published.
+
+R6 Digital (Brisbane CBD)
+
+R6 Digital's GEO page offers generative engine optimisation to get businesses found in answers from ChatGPT, Gemini and AI-powered search. The agency describes itself as a full-service digital agency with an office on Charlotte Street, and its work page names clients including Coinstash and Storelocal. Ask which of those projects involved AI search, since the page does not say. No prices are published.
+
+Margin Media (Brisbane)
+
+Margin Media's HubSpot AI page says it helps Brisbane businesses implement and optimise HubSpot's AI tools, delivered by a local in-house team. It is a HubSpot partner agency that says it has worked for over 18 years, and the page links to a case study on Roo Roofing, a Brisbane roofing company. It suits a business already on HubSpot. No prices are published.
+
+Jason Suli Digital Marketing (Brisbane CBD)
+
+Jason Suli's site describes a Brisbane AI search visibility consultant working across Google Search, Google Maps, AI Overviews, ChatGPT, Gemini and Perplexity. It gives an office on Adelaide Street, links to Google reviews, offers a free AI SEO audit and lists SEO plans from $750 a month, read in December 2026.
+
+Osher Digital (Brisbane CBD)
+
+Osher Digital's Brisbane page describes AI consultants on Eagle Street who advise and build, with every price fixed before work begins. In December 2026 it listed AI agents and assistants from $4,000 plus GST and automation and integrations from $5,000 plus GST, and it links to case studies. Its work is broader than marketing, so it fits a business that wants sales and follow-up automated more than campaigns run.
+
+One more name has a Brisbane presence: Marketing Eye, covered in the Australian list, names Brisbane alongside Melbourne and Sydney on its home page.
+
+AI marketing on the Gold Coast and the Sunshine Coast
+
+Two providers outside Brisbane met the criteria: Media Booth on the Gold Coast and Sunny Coast Digital on the Sunshine Coast. Both say they also work with businesses across Australia.
+
+Media Booth (Ashmore, Gold Coast). Media Booth's home page describes an AI systems and digital marketing agency on the Gold Coast, operating since 2015. It lists business automation, custom software, SEO and AI search, and paid media, shows client logos including Surfers Paradise Helicopters, and links to a case study for On Time Lapse. No prices are published.
+
+Sunny Coast Digital (Sunshine Coast). Sunny Coast Digital's site describes a Sunshine Coast web design business that also offers AI automation services, with client testimonials including the Sunshine Coast Bushwalking Club. It is the smallest provider here and suits a local business that needs a website with simple automations. No prices are published.
+
+What does an AI marketing agency cost in Brisbane?
+
+Most Brisbane providers do not publish prices. Of the eight on this page, two do: Jason Suli lists SEO plans from $750 a month, and Osher Digital lists fixed-price builds from $4,000 plus GST. For the rest, national figures are the best guide.
+
+Marketix Digital's November 2025 guide puts AI SEO for small businesses at AUD 800 to 2,000 a month.
+
+Digital Nomads HQ's June 2026 audit suggests AUD 1,500 to 3,000 a month for a local business on one channel, and AUD 3,000 to 6,000 for an established business on two.
+
+Ask every provider for a written quote with the scope attached. The Australian agency cost guide sets out retainers, hourly rates and what each should include.
+
+Do you need a Brisbane agency, or can the work be remote?
+
+Most AI marketing work is done on your website and accounts, so it can be run from anywhere. A Brisbane provider is worth choosing when you want to meet in person, when local knowledge of suburbs and competitors matters, or when your team needs training on site.
+
+Several providers here sell on being local. Osher Digital says it starts with a day in your office, and Margin Media points to its local in-house team. A remote provider can still do the work well, and Australia's Spam Act and Privacy Act apply to marketing sent to Australians whoever runs it.
+
+How do you choose between them?
+
+Choose by the job first. For AI agents that answer enquiries, look at Due North or Osher Digital. For visibility in AI answers, look at BFJ Digital, R6 Digital or Jason Suli. For a HubSpot account, look at Margin Media.
+
+Then put the same questions to each one. The 12 questions to ask before you sign gives the list, and how to choose an AI SEO agency covers the checks for AI search work.
+
+Where Amber Lan fits
+
+Amber Lan is an AI marketing engineer based in Auckland who works remotely with Australian businesses. There is no Brisbane office. If meeting in person matters to you, choose from the list above.
+
+She builds the system on your own website and accounts, then hands it over with documentation. The services page sets out what she builds. Each build starts with a written scope and is priced per project.
+
+The short version
+
+Six providers in Brisbane met this guide's criteria in December 2026: Due North, BFJ Digital, R6 Digital, Margin Media, Jason Suli Digital Marketing and Osher Digital. Media Booth is on the Gold Coast and Sunny Coast Digital is on the Sunshine Coast.
+
+Two publish prices. The list is not ranked, so pick by the job you need done and ask each provider the same questions.
+
+If remote work suits you, talk to Amber.
+
+Q: What is the best AI marketing agency in Brisbane?
+A: No independent ranking of Brisbane AI marketing agencies exists, so this guide does not name a best one. The right choice depends on the job: Due North builds AI sales and service agents, BFJ Digital, R6 Digital and Jason Suli work on AI search, Margin Media sets up HubSpot's AI tools, and Osher Digital builds automations.
+Q: Is there an AI marketing agency near me in Queensland?
+A: Yes. In December 2026, six providers in Brisbane met this guide's criteria, in Herston, Spring Hill, the Brisbane CBD and the inner north. Media Booth is in Ashmore on the Gold Coast, and Sunny Coast Digital is on the Sunshine Coast. Several also work with businesses across Australia.
+Q: How much do Brisbane AI marketing agencies charge?
+A: Most do not publish prices. In December 2026, Jason Suli listed SEO plans from $750 a month, and Osher Digital listed AI agents from $4,000 plus GST and automation from $5,000 plus GST as fixed-price builds. Marketix Digital's guide puts AI SEO for a small Australian business at AUD 800 to 2,000 a month.
+Q: Can a New Zealand provider work with a Brisbane business?
+A: Yes. AI marketing work is done on your website and accounts, so it can be run remotely. Australia's Spam Act and Privacy Act still apply to marketing sent to Australians, whoever runs it. Amber Lan works this way from Auckland. If meeting in person matters, choose a provider in Brisbane.
+Q: Are there AI marketing agencies on the Gold Coast and the Sunshine Coast?
+A: Yes. Media Booth in Ashmore describes itself as an AI systems and digital marketing agency on the Gold Coast. Sunny Coast Digital is a web design and AI automation business on the Sunshine Coast. Both say they work with businesses locally and across Australia.
+Q: How was this list compiled?
+A: Amber Lan included a provider only when its own website described the service, offered AI marketing work to local businesses and showed public evidence of delivery such as named clients, case studies, testimonials or reviews. Each entry draws on the provider's own pages, read on 11 December 2026. The list is not ranked.
+
 ## How do New Zealand and Australian businesses rank higher in local search and AI answers?
 URL: https://www.flowai.co.nz/blog/local-search-ai-answers-nz-australia
 Author: Amber Lan, AI marketing engineer, Auckland
@@ -8152,6 +8278,8 @@ Lilach Bullock (remote). Lilach Bullock's Australia page says she works with Aus
 Which are the best AI marketing agencies in Australia?
 
 No independent ranking of Australian AI marketing agencies exists, so this guide groups providers by type and does not name a best one. The best choice depends on the job: an AI search specialist for visibility in AI answers, an AI-native agency for a full build, an automation firm for follow-up and bookings.
+
+For one city in detail, see AI marketing agencies in Brisbane.
 
 Most "best of" lists come from agencies ranking themselves or from directories that sell placement, as the next section shows. To compare AI marketing agencies fairly, put the same questions to each one. The 12 questions to ask before you sign gives the list, what is an AI marketing agency? explains the term, and how to choose an AI SEO agency covers AI search providers.
 
