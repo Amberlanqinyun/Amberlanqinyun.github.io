@@ -32,10 +32,10 @@
 <meta property="og:image" content="https://www.flowai.co.nz/og.png?v=3">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/fonts/google-sans-flex-vf.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
-<link rel="stylesheet" href="/assets/site-header.css">
+<link rel="stylesheet" href="/assets/site.css?v=40">
+<link rel="stylesheet" href="/assets/site-header.css?v=40">
 <link rel="stylesheet" href="/assets/site-footer.css">
-<link rel="stylesheet" href="/assets/motion.css">
+<link rel="stylesheet" href="/assets/motion.css?v=40">
 <style>
 .dotpage{
 --amber:#f2b93f;--amber-soft:rgba(242,185,63,.14);--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1)}
@@ -52,7 +52,7 @@ font-size:1.1rem;font-weight:600;letter-spacing:-.01em;line-height:1.3}
 .dotpage p{
 margin:0}
 .dotpage .eyebrow{
-font-family:var(--mono);font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
+font-family:var(--mono);font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--soft)}
 .dotpage .wrap{
 width:min(100% - 48px,1080px);margin-inline:auto}
 .dotpage section{
@@ -64,11 +64,11 @@ margin-top:1.25rem}
 .dotpage .lead{
 font-size:1.15rem;max-width:52ch;color:var(--muted)}
 .dotpage .small{
-font-size:13px;color:var(--soft)}
+font-size:14px;color:var(--soft)}
 .dotpage .mono{
 font-family:var(--mono);font-size:.85em}
 .dotpage .dbtn{
-display:inline-flex;align-items:center;gap:.5rem;min-height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--hair-strong);background:none;color:var(--fg);font:inherit;font-size:14px;font-weight:500;cursor:pointer;transition:border-color .2s,background .2s,transform .2s var(--ease)}
+display:inline-flex;align-items:center;gap:.5rem;min-height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--hair-strong);background:none;color:var(--fg);font:inherit;font-size:15px;font-weight:500;cursor:pointer;transition:border-color .2s,background .2s,transform .2s var(--ease)}
 .dotpage .dbtn:hover{
 border-color:var(--fg)}
 .dotpage .dbtn:active{
@@ -80,7 +80,7 @@ background:var(--amber);color:var(--ink);border-color:var(--amber)}
 .dotpage .drow{
 display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
 .dotpage .toc{
-display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;font-size:13px;margin-top:1.5rem}
+display:flex;flex-wrap:wrap;gap:.35rem 1.25rem;font-size:14px;margin-top:1.5rem}
 .dotpage .toc a{
 border:0;color:var(--soft)}
 .dotpage .toc a:hover{
@@ -95,7 +95,7 @@ background:#0a0a09}
 .dotpage .stage svg{
 width:100%;height:100%;display:block}
 .dotpage .stage .cap{
-position:absolute;left:1rem;bottom:.9rem;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+position:absolute;left:1rem;bottom:.9rem;font-family:var(--mono);font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
 .dotpage .stage .cap b{
 color:var(--fg);font-weight:500}
 .dotpage .ctl-group{
@@ -110,15 +110,15 @@ max-width:none;aspect-ratio:auto;min-height:420px}
 .dotpage .steps{
 list-style:none;margin:0;padding:0;border:1px solid var(--hair);border-radius:16px;background:var(--surface);overflow:hidden}
 .dotpage .steps li{
-display:grid;grid-template-columns:2.4rem 1fr auto;gap:.75rem;align-items:baseline;padding:.9rem 1.1rem;border-bottom:1px solid var(--hair);font-size:14px;color:var(--soft);transition:background .3s,color .3s}
+display:grid;grid-template-columns:2.4rem 1fr auto;gap:.75rem;align-items:baseline;padding:.9rem 1.1rem;border-bottom:1px solid var(--hair);font-size:15px;color:var(--soft);transition:background .3s,color .3s}
 .dotpage .steps li:last-child{
 border-bottom:0}
 .dotpage .steps li i{
-font-family:var(--mono);font-style:normal;font-size:11px;color:var(--soft)}
+font-family:var(--mono);font-style:normal;font-size:12px;color:var(--soft)}
 .dotpage .steps li b{
 color:inherit;font-weight:500}
 .dotpage .steps li em{
-font-style:normal;font-family:var(--mono);font-size:11px}
+font-style:normal;font-family:var(--mono);font-size:12px}
 .dotpage .steps li.is-on{
 background:var(--amber-soft);color:var(--fg)}
 .dotpage .steps li.is-on i{
@@ -130,7 +130,7 @@ display:block;height:100%;width:0;background:var(--amber);transition:width .2s l
 .dotpage .thread{
 position:absolute;left:1.25rem;right:1.25rem;top:1.25rem;display:grid;gap:.5rem;pointer-events:none}
 .dotpage .msg{
-max-width:72%;padding:.55rem .8rem;border-radius:12px;font-size:13px;line-height:1.45;opacity:0;transform:translateY(6px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
+max-width:72%;padding:.55rem .8rem;border-radius:12px;font-size:14px;line-height:1.45;opacity:0;transform:translateY(6px);transition:opacity .4s var(--ease),transform .4s var(--ease)}
 .dotpage .msg.is-on{
 opacity:1;transform:none}
 .dotpage .msg.you{
@@ -149,9 +149,9 @@ border-color:var(--amber);background:var(--amber-soft)}
 .dotpage .eye svg{
 width:72px;height:72px;display:block}
 .dotpage .eye b{
-display:block;color:var(--fg);font-weight:600;font-size:13.5px;letter-spacing:-.01em}
+display:block;color:var(--fg);font-weight:600;font-size:14px;letter-spacing:-.01em}
 .dotpage .eye span{
-display:block;font-size:11.5px;color:var(--soft);line-height:1.35}
+display:block;font-size:12px;color:var(--soft);line-height:1.35}
 .dotpage /* panels */
 .dgrid{
 display:grid;gap:1rem;margin-top:2.25rem}
@@ -166,7 +166,7 @@ border:1px solid var(--hair);border-radius:16px;background:var(--surface);paddin
 .dotpage .panel h3{
 margin-bottom:.45rem}
 .dotpage .panel p{
-font-size:14.5px;color:var(--muted)}
+font-size:15px;color:var(--muted)}
 .dotpage .panel .eyebrow{
 display:block;margin-bottom:.9rem}
 .dotpage .panel .demo-row{
@@ -174,11 +174,11 @@ display:flex;align-items:center;gap:1rem;margin-top:1rem}
 .dotpage .panel .demo-row svg{
 width:48px;height:48px;flex:none}
 .dotpage .panel input{
-width:100%;min-height:42px;padding:0 .9rem;border:1px solid var(--hair-strong);border-radius:10px;background:var(--surface-strong);color:var(--fg);font:inherit;font-size:14px}
+width:100%;min-height:42px;padding:0 .9rem;border:1px solid var(--hair-strong);border-radius:10px;background:var(--surface-strong);color:var(--fg);font:inherit;font-size:15px}
 .dotpage .panel input:focus{
 outline:none;border-color:var(--fg)}
 .dotpage .toggle{
-display:inline-flex;align-items:center;gap:.6rem;font-size:14px;color:var(--fg);cursor:pointer;margin-top:1rem}
+display:inline-flex;align-items:center;gap:.6rem;font-size:15px;color:var(--fg);cursor:pointer;margin-top:1rem}
 .dotpage .toggle input{
 width:auto;min-height:0;accent-color:var(--amber)}
 .dotpage /* anatomy */
@@ -187,22 +187,22 @@ display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;margin-t
 .dotpage .anatomy svg{
 width:100%;height:auto;display:block}
 .dotpage .anatomy ol{
-margin:0;padding-left:1.2rem;font-size:14.5px}
+margin:0;padding-left:1.2rem;font-size:15px}
 .dotpage .anatomy li{
 margin:.5rem 0}
 .dotpage .anatomy li b{
 color:var(--fg);font-weight:600}
 .dotpage /* spec tables */
 .spec{
-width:100%;border-collapse:collapse;margin-top:2rem;font-size:14px}
+width:100%;border-collapse:collapse;margin-top:2rem;font-size:15px}
 .dotpage .spec th{
-font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);text-align:left;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--hair-strong);font-weight:500}
+font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);text-align:left;padding:.6rem .75rem .6rem 0;border-bottom:1px solid var(--hair-strong);font-weight:500}
 .dotpage .spec td{
 padding:.7rem .75rem .7rem 0;border-bottom:1px solid var(--hair);vertical-align:top;color:var(--muted)}
 .dotpage .spec td:first-child{
 color:var(--fg);font-weight:500}
 .dotpage .spec td.m{
-font-family:var(--mono);font-size:12.5px;white-space:nowrap}
+font-family:var(--mono);font-size:13px;white-space:nowrap}
 .dotpage .tablewrap{
 overflow-x:auto}
 .dotpage /* sizes and pixel grid */
@@ -211,7 +211,7 @@ display:flex;flex-wrap:wrap;align-items:flex-end;gap:2.5rem;margin-top:2rem;padd
 .dotpage .size{
 display:grid;justify-items:center;gap:.75rem}
 .dotpage .size .lbl{
-font-family:var(--mono);font-size:11px;color:var(--soft)}
+font-family:var(--mono);font-size:12px;color:var(--soft)}
 .dotpage .pix{
 display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:center;margin-top:1rem;padding:2rem;border:1px solid var(--hair);border-radius:16px;background:var(--surface)}
 .dotpage .pix svg{
@@ -230,9 +230,9 @@ border-color:var(--hair-strong)}
 .dotpage .agent svg{
 width:52px;height:52px;display:block}
 .dotpage .agent b{
-display:block;color:var(--fg);font-weight:600;font-size:14.5px;letter-spacing:-.01em}
+display:block;color:var(--fg);font-weight:600;font-size:15px;letter-spacing:-.01em}
 .dotpage .agent span{
-display:block;font-size:12.5px;color:var(--soft);margin-top:.15rem;line-height:1.4}
+display:block;font-size:13px;color:var(--soft);margin-top:.15rem;line-height:1.4}
 .dotpage .agent .sig{
 font-family:var(--mono);font-size:10.5px;color:var(--soft);margin-top:.35rem;letter-spacing:.04em}
 .dotpage .subhead{
@@ -245,17 +245,17 @@ max-width:60ch}
 .mock{
 border:1px solid var(--hair);border-radius:16px;background:var(--surface);overflow:hidden}
 .dotpage .mock .bar{
-display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem 1rem;border-bottom:1px solid var(--hair);font-size:13px}
+display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.8rem 1rem;border-bottom:1px solid var(--hair);font-size:14px}
 .dotpage .mock .bar b{
 color:var(--fg);font-weight:600}
 .dotpage .status{
-display:inline-flex;align-items:center;gap:.5rem;color:var(--soft);font-size:12.5px}
+display:inline-flex;align-items:center;gap:.5rem;color:var(--soft);font-size:13px}
 .dotpage .status svg{
 width:18px;height:18px}
 .dotpage .recents{
 list-style:none;margin:0;padding:.5rem}
 .dotpage .recents li{
-display:grid;grid-template-columns:28px 1fr auto;gap:.75rem;align-items:center;padding:.6rem .6rem;border-radius:10px;font-size:13.5px;color:var(--muted)}
+display:grid;grid-template-columns:28px 1fr auto;gap:.75rem;align-items:center;padding:.6rem .6rem;border-radius:10px;font-size:14px;color:var(--muted)}
 .dotpage .recents li:hover{
 background:var(--surface-strong)}
 .dotpage .recents li svg{
@@ -265,7 +265,7 @@ color:var(--fg);font-weight:500}
 .dotpage .recents li em{
 font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--soft)}
 .dotpage .pillnav{
-display:inline-flex;align-items:center;gap:1.1rem;padding:.45rem .5rem .45rem .9rem;border:1px solid var(--hair-strong);border-radius:999px;background:rgba(23,23,21,.85);font-size:13.5px;color:var(--muted);white-space:nowrap;max-width:100%;overflow:hidden}
+display:inline-flex;align-items:center;gap:1.1rem;padding:.45rem .5rem .45rem .9rem;border:1px solid var(--hair-strong);border-radius:999px;background:rgba(23,23,21,.85);font-size:14px;color:var(--muted);white-space:nowrap;max-width:100%;overflow:hidden}
 .dotpage .pillnav>span{
 flex:none}
 .dotpage .pillnav .brand{
@@ -273,9 +273,9 @@ display:inline-flex;align-items:center;gap:.5rem;color:var(--fg);font-weight:600
 .dotpage .pillnav .brand svg{
 width:24px;height:24px}
 .dotpage .pillnav .cta{
-display:inline-flex;align-items:center;gap:.5rem;background:var(--amber);color:var(--ink);font-weight:600;padding:.45rem .5rem .45rem .9rem;border-radius:999px;font-size:13.5px}
+display:inline-flex;align-items:center;gap:.5rem;background:var(--amber);color:var(--ink);font-weight:600;padding:.45rem .5rem .45rem .9rem;border-radius:999px;font-size:14px}
 .dotpage .pillnav .cta i{
-display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(14,14,13,.18);font-style:normal;font-size:11px}
+display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:rgba(14,14,13,.18);font-style:normal;font-size:12px}
 .dotpage .pillnav .cta svg{
 width:22px;height:22px;display:none}
 .dotpage .pillnav .cta:hover i{
@@ -289,14 +289,14 @@ width:96px;height:96px}
 .dotpage .four04 b{
 color:var(--fg);font-size:1.3rem;font-weight:600;letter-spacing:-.02em}
 .dotpage .loading{
-display:flex;align-items:center;gap:.75rem;padding:1.5rem;font-size:14px}
+display:flex;align-items:center;gap:.75rem;padding:1.5rem;font-size:15px}
 .dotpage .loading svg{
 width:40px;height:40px}
 .dotpage .night{
 background:#0a0a09}
 .dotpage /* code */
 pre{
-margin:1.5rem 0 0;padding:1.1rem 1.25rem;border:1px solid var(--hair);border-radius:12px;background:var(--surface);color:var(--muted);font-family:var(--mono);font-size:12.5px;line-height:1.6;overflow:auto;max-height:420px}
+margin:1.5rem 0 0;padding:1.1rem 1.25rem;border:1px solid var(--hair);border-radius:12px;background:var(--surface);color:var(--muted);font-family:var(--mono);font-size:13px;line-height:1.6;overflow:auto;max-height:420px}
 .dotpage pre b{
 color:var(--fg);font-weight:500}
 .dotpage /* rules */
@@ -305,7 +305,7 @@ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:2
 .dotpage .rules ul{
 margin:0;padding-left:1.1rem}
 .dotpage .rules li{
-margin:.35rem 0;font-size:14.5px;color:var(--muted)}
+margin:.35rem 0;font-size:15px;color:var(--muted)}
 .dotpage .rules li b{
 color:var(--fg);font-weight:600}
 .dotpage .decide{
@@ -313,11 +313,11 @@ counter-reset:d;list-style:none;margin:2rem 0 0;padding:0;border-top:1px solid v
 .dotpage .decide li{
 counter-increment:d;display:grid;grid-template-columns:2.5rem 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--hair)}
 .dotpage .decide li::before{
-content:counter(d,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--amber);padding-top:.3rem}
+content:counter(d,decimal-leading-zero);font-family:var(--mono);font-size:13px;color:var(--amber);padding-top:.3rem}
 .dotpage .decide b{
 display:block;color:var(--fg);font-weight:600;margin-bottom:.2rem}
 .dotpage .decide p{
-font-size:14.5px}
+font-size:15px}
 @media(max-width:860px){
 .dotpage .dhero, .dotpage .g2, .dotpage .g3, .dotpage .rules, .dotpage .run, .dotpage .anatomy, .dotpage .pix{
 grid-template-columns:1fr}
@@ -338,11 +338,11 @@ animation:none!important;transition:none!important}
 </style>
 <script src="/assets/motion.js" defer></script>
 <script src="/assets/dot.js?v=9" defer></script>
-<link rel="stylesheet" href="/assets/claude.css?v=14">
-<link rel="stylesheet" href="/assets/highend.css?v=11">
-<link rel="stylesheet" href="/assets/liquid.css?v=1">
+<link rel="stylesheet" href="/assets/claude.css?v=40">
+<link rel="stylesheet" href="/assets/highend.css?v=40">
+<link rel="stylesheet" href="/assets/liquid.css?v=40">
 <script src="/assets/liquid.js?v=2" defer></script>
-<link rel="stylesheet" href="/assets/glass.css?v=25">
+<link rel="stylesheet" href="/assets/glass.css?v=40">
 <script src="/assets/glass.js?v=3" defer></script>
 <script>document.documentElement.className += ' has-nav';</script>
 <script src="/assets/nav.js?v=1" defer onerror="document.documentElement.classList.remove('has-nav')"></script>

@@ -425,7 +425,7 @@ body::after { right: max(var(--gutter), calc(50% - (var(--measure) / 2))); }
 .plan { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s-5); }
 .plan-name { color: var(--soft); font-size: var(--t-label); font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; }
 .plan-price { color: var(--fg); font-size: clamp(2.5rem, 4.6vw, 3.75rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; }
-.plan-price small { margin-left: var(--s-2); color: var(--soft); font-size: 1rem; font-weight: 400; letter-spacing: 0; }
+.plan-price small { margin-left: var(--s-2); color: var(--soft); font-size: 1.0625rem; font-weight: 400; letter-spacing: 0; }
 .plan p { color: var(--muted); text-wrap: pretty; }
 .plan ul { padding: 0; list-style: none; color: var(--muted); }
 .plan li { padding: var(--s-3) 0; border-top: 1px solid var(--hair); }
@@ -439,7 +439,7 @@ body::after { right: max(var(--gutter), calc(50% - (var(--measure) / 2))); }
 .faq details:last-child { border-bottom: 1px solid var(--hair); }
 .faq summary {
   display: flex; align-items: center; justify-content: space-between; gap: var(--s-5);
-  padding: var(--s-5) 0; color: var(--fg); font-size: 1.05rem; font-weight: 600; cursor: pointer; list-style: none;
+  padding: var(--s-5) 0; color: var(--fg); font-size: 1.125rem; font-weight: 600; cursor: pointer; list-style: none;
 }
 .faq summary::-webkit-details-marker { display: none; }
 .faq summary::after { content: "+"; flex: none; color: var(--soft); font-size: 1.4rem; font-weight: 300; line-height: 1; transition: transform 220ms var(--ease); }
@@ -492,7 +492,7 @@ body::after { right: max(var(--gutter), calc(50% - (var(--measure) / 2))); }
 .stat { text-align: left; }
 .stat-num { color: var(--fg); font-size: clamp(2.4rem, 4.5vw, 3.6rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
 .stat-label { margin-top: 0.75rem; color: var(--muted); font-size: var(--t-body); line-height: 1.5; max-width: 24ch; text-wrap: pretty; }
-.stat-src { display: block; margin-top: 0.6rem; color: var(--soft); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; }
+.stat-src { display: block; margin-top: 0.6rem; color: var(--soft); font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; }
 @media (max-width: 900px) { .value-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 540px) { .value-grid { grid-template-columns: 1fr; } }
 
@@ -578,11 +578,11 @@ h1, h2 { font-weight: 560; letter-spacing: -0.035em; line-height: 0.98; }
 h1 { font-weight: 540; letter-spacing: -0.045em; line-height: 0.94; }
 h2 { text-wrap: pretty; max-width: 20ch; }
 .eyebrow {
-  font-family: var(--mono); font-size: 12px; font-weight: 400;
+  font-family: var(--mono); font-size: 13px; font-weight: 400;
   letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft);
 }
 .small, .stat-src, .step .small { font-variant-numeric: tabular-nums; }
-.stat-src, .step > .small, .facts b { font-family: var(--mono); letter-spacing: 0.06em; text-transform: uppercase; font-size: 11px; }
+.stat-src, .step > .small, .facts b { font-family: var(--mono); letter-spacing: 0.06em; text-transform: uppercase; font-size: 12px; }
 
 /* The stack: four steps, each a size wider than before */
 .stack > .eyebrow + h1, .stack > .eyebrow + h2 { margin-top: var(--s-7); }
@@ -637,7 +637,7 @@ h2 { text-wrap: pretty; max-width: 20ch; }
   text-align: left;
 }
 .offer__price { margin-top: var(--s-6); color: var(--fg); font-size: clamp(2.25rem, 4vw, 3.5rem); font-weight: 540; letter-spacing: -0.04em; line-height: 1; }
-.offer__price span { display: block; margin-top: var(--s-4); font-family: var(--mono); font-size: 11px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
+.offer__price span { display: block; margin-top: var(--s-4); font-family: var(--mono); font-size: 12px; font-weight: 400; letter-spacing: 0.08em; text-transform: uppercase; color: var(--soft); }
 .offer__lead { margin-top: var(--s-7); color: var(--muted); font-size: var(--t-body); line-height: 1.6; max-width: 40ch; text-wrap: pretty; }
 .offer__list { margin: 0; padding: 0; list-style: none; }
 .offer__list li { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-4); padding: var(--s-4) 0; border-top: 1px solid var(--hair); color: var(--fg); font-size: var(--t-body); line-height: 1.5; }

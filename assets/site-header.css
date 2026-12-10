@@ -30,7 +30,7 @@
   align-items: center;
   gap: var(--s-3);
   color: #faf8f3;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 680;
   letter-spacing: -0.03em;
   line-height: 1;
@@ -57,7 +57,7 @@
 .site-header__nav a {
   margin: 0;
   color: rgba(250, 248, 243, 0.68);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 560;
   letter-spacing: 0;
   line-height: 1;
@@ -169,7 +169,7 @@
      target height (WCAG 2.2, SC 2.5.8) without changing how it looks. */
   .site-header__nav a {
     padding-block: var(--s-2);
-    font-size: 13px;
+    font-size: 14px;
   }
 
   .site-header__contact { display: none; }
@@ -183,7 +183,7 @@
     align-items: center;
     padding-block: 0;
     padding-inline: var(--s-4);
-    font-size: 13px;
+    font-size: 14px;
   }
 }
 

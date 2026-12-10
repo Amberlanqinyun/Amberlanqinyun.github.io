@@ -15,18 +15,18 @@
 .site-header__nav .lang-switch a {
   padding: 2px 0;
   color: rgba(250, 248, 243, 0.5);
-  font-size: 12.5px;
+  font-size: 13px;
   font-weight: 560;
   letter-spacing: 0.02em;
 }
 .site-header__nav .lang-switch a:hover,
 .site-header__nav .lang-switch a[aria-current="true"] { color: #faf8f3; }
 .site-header__nav .lang-switch a[aria-current="true"] { pointer-events: none; }
-.lang-switch__sep { color: rgba(250, 248, 243, 0.24); font-size: 12px; }
+.lang-switch__sep { color: rgba(250, 248, 243, 0.24); font-size: 13px; }
 
 @media (max-width: 640px) {
   .site-header__nav .lang-switch { margin-left: auto; padding: 2px 8px; }
-  .site-header__nav .lang-switch a { padding-block: 8px; font-size: 12px; }
+  .site-header__nav .lang-switch a { padding-block: 8px; font-size: 13px; }
 }
 
 @media print { .lang-switch { display: none !important; } }
