@@ -193,7 +193,7 @@
   },
   "zh/about.html": {
     "source": "about.html",
-    "sha": "bb8b898fcb12"
+    "sha": "b80fb207364f"
   },
   "zh/ai-marketing-services/ai-agent-development.html": {
     "source": "ai-marketing-services/ai-agent-development.html",
@@ -201,23 +201,31 @@
   },
   "zh/ai-marketing-services/ai-automation-consultant.html": {
     "source": "ai-marketing-services/ai-automation-consultant.html",
-    "sha": "cbdff8811608"
+    "sha": "50173e588532"
   },
   "zh/ai-marketing-services/auckland.html": {
     "source": "ai-marketing-services/auckland.html",
-    "sha": "450e6f25d84b"
+    "sha": "50922cb0e070"
   },
   "zh/ai-marketing-services/australia.html": {
     "source": "ai-marketing-services/australia.html",
-    "sha": "cc9d0159c69d"
+    "sha": "3aa7b572170d"
   },
   "zh/ai-marketing-services/claude-code-consultant.html": {
     "source": "ai-marketing-services/claude-code-consultant.html",
     "sha": "229fd8aeb071"
   },
+  "zh/ai-marketing-services/fractional-cmo.html": {
+    "source": "ai-marketing-services/fractional-cmo.html",
+    "sha": "f556620fb21b"
+  },
+  "zh/ai-marketing-services/gtm-engineer.html": {
+    "source": "ai-marketing-services/gtm-engineer.html",
+    "sha": "10b04c3278f9"
+  },
   "zh/ai-marketing-services/index.html": {
     "source": "ai-marketing-services/index.html",
-    "sha": "ea11c7fdbe8a"
+    "sha": "fdb1e388b11c"
   },
   "zh/ai-marketing-services/marketing-automation-consultant.html": {
     "source": "ai-marketing-services/marketing-automation-consultant.html",
@@ -225,7 +233,7 @@
   },
   "zh/ai-marketing-services/new-zealand.html": {
     "source": "ai-marketing-services/new-zealand.html",
-    "sha": "e104dd151ffd"
+    "sha": "01528f0b722f"
   },
   "zh/cases.html": {
     "source": "cases.html",
@@ -257,15 +265,15 @@
   },
   "zh/sprints/ai-search.html": {
     "source": "sprints/ai-search.html",
-    "sha": "7c3646d8abfc"
+    "sha": "9060f15d4c5e"
   },
   "zh/sprints/analytics.html": {
     "source": "sprints/analytics.html",
-    "sha": "79645765a1c9"
+    "sha": "601f5b9892e1"
   },
   "zh/sprints/content-engine.html": {
     "source": "sprints/content-engine.html",
-    "sha": "3f927f2bbeee"
+    "sha": "1746451574a8"
   },
   "zh/sprints/index.html": {
     "source": "sprints/index.html",
@@ -273,11 +281,11 @@
   },
   "zh/sprints/outbound.html": {
     "source": "sprints/outbound.html",
-    "sha": "e6cf38c83104"
+    "sha": "a0a2cdf0382b"
   },
   "zh/sprints/positioning.html": {
     "source": "sprints/positioning.html",
-    "sha": "3b322bd76c45"
+    "sha": "fb7ba9191c81"
   },
   "zh/templates/ai-citability.html": {
     "source": "templates/ai-citability.html",
