@@ -5160,7 +5160,7 @@ Publishing and follow-up. Approved work goes out on your accounts. Enquiries get
 
 Reporting. You see enquiries, their sources, cost per enquiry and a recommendation on what to stop.
 
-Agencies differ in how much of this they cover. Some run one job, such as AI search or ads. Others run the whole loop. The owner's test for whether you need one sorts the five types you will meet and who each suits.
+Agencies differ in how much of this they cover. Some run one job, such as AI search or ads. Others run the whole loop. For the search job alone, see how to choose an AI SEO agency. The owner's test for whether you need one sorts the five types you will meet and who each suits.
 
 How is an AI digital marketing agency different from a traditional agency?
 
@@ -5282,6 +5282,138 @@ Q: How do I find an AI marketing agency near me?
 A: Start with a list that checks each provider against published criteria, then shortlist three. Location matters less than it did, because most of the work is done on your accounts and reviewed online. If meeting in person matters to you, filter by city first and apply the same checks.
 Q: Who owns the prompts, agents and data when the contract ends?
 A: It depends on the contract, so settle it before you sign. Pages, tracking, content and customer data should sit on accounts in your name from the first day. Ask in writing whether the automations and agent instructions transfer to you, are licensed to you, or stop when you cancel.
+
+## AI SEO agency: how to choose one for AI search.
+URL: https://www.flowai.co.nz/blog/ai-seo-agency
+Author: Amber Lan, AI marketing engineer, Auckland
+Updated: 2026-12-11
+
+Short answer: An AI SEO agency works on two things: ranking your pages in Google, and getting your business named in answers from ChatGPT, Perplexity and Google's AI Overviews. Judge one on what it can show you: which questions it tracks, which pages it changed, and where you are now cited.
+
+What is an AI SEO agency?
+
+An AI SEO agency works on two things: ranking your pages in Google, and getting your business named in answers from ChatGPT, Perplexity and Google's AI Overviews. Judge one on what it can show you: which questions it tracks, which pages it changed, and where you are now cited.
+
+The second job goes by several names. Answer engine optimisation (AEO) and generative engine optimisation (GEO) are the common ones, and some agencies call the whole service "AI search optimisation". The AEO guide explains the work itself. This page is about choosing who does it.
+
+The two jobs overlap less than you might expect. Ahrefs' own analysis of 15,000 prompts in 2025 found only 12% of URLs cited by ChatGPT, Gemini and Copilot ranked in Google's top 10 for the same prompt. An agency that reports rankings alone is reporting half the picture.
+
+What should an AI SEO or AEO agency deliver in the first month?
+
+In the first month an AI SEO agency should deliver a tested list of customer questions, a baseline showing where your business appears today, a set of fixes made on your own site, and a report format you will see every month. Anything less is a strategy deck.
+
+A question list. Twenty to fifty questions your customers ask an AI assistant, agreed with you in writing.
+
+A baseline. Each question run through the main AI tools, recording whether your business is named and which sources are cited instead.
+
+Technical access. Confirmation that AI crawlers such as GPTBot, ClaudeBot and PerplexityBot can read the site, plus schema markup on the pages that matter.
+
+Page changes. Direct answers added to service pages and guides, on your domain, with a list of what changed.
+
+A plan for mentions. Which other sites should name your business, and how the agency will earn that.
+
+The fifth item matters more than most agencies admit. An Ahrefs correlation study of 75,000 brands found branded web mentions had the strongest link to AI Overview visibility (0.664), well ahead of backlinks (0.218). The AEO checklist lists all twenty steps in order.
+
+Which marketing agencies specialise in AI search?
+
+Five agencies in Australia and New Zealand list AI search as a lead service on their own websites and show evidence of delivery: Prosperity Media, Optimising and Webmasters Group in Australia, and Pead and The Optimisers in New Zealand. They are listed here by country, without ranking.
+
+Each entry meets the three criteria used in the Australian list and the New Zealand list: a public website that describes the service, AI search offered to local businesses, and public evidence of delivery. Service pages were read on 11 December 2026. The claims are the agencies' own, and Amber Lan has not independently verified them.
+
+AgencyBased inWhat its site says it doesPrices published
+
+Prosperity MediaSydney and MelbourneGEO, digital PR placements, schema and citation reportingNo
+
+OptimisingMelbourneAI visibility audits, GEO campaigns and AI visibility reporting, run alongside SEONo
+
+Webmasters GroupMelbourneAEO for Melbourne businesses across Google's AI answers, ChatGPT, Copilot, Gemini and PerplexityNo
+
+PeadAucklandGEO and AEO support from a communications agency: advisory, audits and workshopsNo
+
+The OptimisersAucklandGEO to get brands mentioned and recommended in AI-powered search, alongside SEONo
+
+Many general agencies also sell AI search as an addition to SEO. The two country lists cover those, grouped by type.
+
+How do you check an agency's AI search results for yourself?
+
+You can check an agency's AI search results by running its own category through an AI assistant, asking for a before-and-after test on a past client, and confirming the changes sit on the client's own site. Six checks cover it, and each has a clear good answer.
+
+CheckWhat to askA good answer
+
+Tracked questionsWhich customer questions will you test for us?A written list, agreed before work starts
+
+BaselineWhere do we appear today?A dated record of each question, each AI tool and the sources cited
+
+Crawler accessCan AI crawlers read our site?A check of robots.txt and server rules, with the fix if they are blocked
+
+Pages changedWhat will you change on our site?Named pages and the specific edits, in plain language
+
+Mentions earnedWhich other sites will name us, and how?Named publications or directories and an honest view of the odds
+
+Monthly reportWhat will the report show?The same questions re-tested, with citations gained and lost
+
+Then test the agency itself. Ask an AI assistant the question a buyer would ask about the agency's own category in its own city. An agency that sells this work and is never named has something to explain.
+
+What does AI SEO cost in Australia and New Zealand?
+
+Published 2026 guides put AI SEO for a small Australian business at about AUD 800 to 2,000 a month, and fuller AI search programmes at AUD 1,500 to 15,000 a month. New Zealand agencies rarely publish AI search prices, and general NZ SEO packages run from about NZD 500 to 2,500 a month.
+
+Marketix Digital's November 2025 guide puts AI SEO for small businesses at AUD 800 to 2,000 a month, and a full AI SEO audit at AUD 1,000 to 3,500.
+
+Horntech's May 2026 Sydney guide lists AI search tiers at AUD 1,500 to 2,500, AUD 3,000 to 5,000 and AUD 6,000 to 10,000 or more a month.
+
+Intelligent Resourcing, a Victorian agency, puts AEO and GEO retainers in Australia at AUD 3,000 to 15,000 a month.
+
+None of the five agencies in the table publishes a price, so ask for a written quote with the scope attached. The Australian agency cost guide and the New Zealand agency cost guide set these figures beside ordinary SEO retainers.
+
+AI SEO, AEO and GEO: is it one service or three?
+
+For a buyer it is one service with three names. SEO works on ranking pages in search results. AEO and GEO work on being quoted inside AI answers. A good agency does them together, because the AI tools draw on the same web pages that search engines index.
+
+The names tell you where an agency came from more than what it does. SEO agencies tend to say "AI SEO". Public relations and communications agencies tend to say "GEO" and lean on earning mentions. Either can work. AEO vs SEO vs GEO sets out the differences in full.
+
+What are the red flags?
+
+The clearest red flag is a guaranteed result. No agency controls what an AI assistant says, so a promise of a fixed position in ChatGPT or AI Overviews is a promise nobody can keep. Four other signs deserve a second look.
+
+A guarantee. The research is still early. Aggarwal and colleagues' KDD 2024 paper on generative engine optimisation found content changes could lift visibility in generative engine answers by up to 40%, on a research benchmark. That supports doing the work. It does not support a guarantee.
+
+No baseline. Without a dated record of where you started, no later report means anything.
+
+Rankings only. A report with keyword positions and no AI answers is an SEO report with a new cover.
+
+Changes you cannot see. Every edit should be on your own domain and listed for you.
+
+A long first contract. A fixed-scope first project shows more than a twelve-month retainer.
+
+Where Amber Lan fits
+
+Amber Lan is an AI marketing engineer in Auckland who builds the AI search system on your own site and accounts, working remotely across New Zealand and Australia. She is one engineer, so if you want a team with digital PR staff, an agency from the table fits better.
+
+Her version of this work is a one-week sprint with a fixed scope: the question list, the baseline, the fixes and the report. The AI search sprint sets out what ships.
+
+It starts with a written scope. Each build is scoped and priced per project.
+
+The short version
+
+An AI SEO agency should make your business easier to rank and easier for AI assistants to quote. Before you sign, ask for the question list, the baseline, the pages it will change and the monthly report.
+
+Five agencies in Australia and New Zealand list AI search as a lead service. None publishes prices, and published guides put the work at AUD 800 to 15,000 a month depending on scope. Walk away from any guarantee.
+
+To see where your business stands in AI answers today, talk to Amber.
+
+Q: Can you recommend marketing agencies with expertise in AI search optimisation?
+A: In Australia, Prosperity Media, Optimising and Webmasters Group each list AI search optimisation (also spelled optimization) as a service on their own websites. In New Zealand, Pead and The Optimisers do. This guide lists them without ranking them. Ask each which customer questions it will test before and after the work.
+Q: What is the best AI SEO agency for a small business?
+A: The best AI SEO agency for a small business is one that tests a fixed list of your customers' questions before it starts, explains each change in plain language, leaves the changes on your own website and reports which questions now return your business. Prefer a short fixed-scope project to a long retainer for the first round.
+Q: How long before my business shows up in ChatGPT answers?
+A: Nobody can promise a date, and there is no reliable published timeline. It depends on how your site is built, how often your business is mentioned elsewhere on the web and how competitive the question is. Agree a list of questions, test them monthly and judge the trend over three months.
+Q: Is AI SEO different from normal SEO?
+A: It builds on it. Normal SEO works on ranking pages in search results. AI SEO adds the work of being quoted inside an AI answer: direct answers to customer questions, schema markup, access for AI crawlers and mentions of your business on other trusted sites. A site with weak ordinary SEO rarely does well in AI answers.
+Q: Can I do AI search optimisation without an agency?
+A: Yes, for the basics. An owner can write clear answers to the questions customers ask, keep business details consistent across the web and check that AI crawlers are allowed. An agency or engineer earns the fee on technical fixes, on earning mentions from other sites and on measuring results across several AI tools.
+Q: What does an AI SEO agency charge in Australia?
+A: Published 2026 guides put AI SEO for a small business at about AUD 800 to 2,000 a month, Sydney AI search tiers at AUD 1,500 to 10,000 or more a month, and AEO and GEO retainers at AUD 3,000 to 15,000 a month. Most agencies do not publish prices, so ask for a written quote.
 
 ## How do New Zealand and Australian businesses rank higher in local search and AI answers?
 URL: https://www.flowai.co.nz/blog/local-search-ai-answers-nz-australia
@@ -6978,7 +7110,7 @@ The right AI marketing provider shows you a working system, names the person who
 
 Labels are a weak signal in this market. Gartner estimated in June 2025 that only about 130 of the thousands of vendors selling agentic AI are real, in a warning about "agent washing", and predicted over 40% of agentic AI projects will be cancelled by the end of 2027. The same caution applies to marketing providers that have added "AI" to their name.
 
-If the term itself is new to you, what is an AI marketing agency? gives the definition and the prices. If you are still deciding which kind of help you need, start with what AI marketing services include, or the overview of AI marketing services across New Zealand and Australia. This guide assumes you have a shortlist and want to compare it.
+If the term itself is new to you, what is an AI marketing agency? gives the definition and the prices, and how to choose an AI SEO agency covers AI search providers. If you are still deciding which kind of help you need, start with what AI marketing services include, or the overview of AI marketing services across New Zealand and Australia. This guide assumes you have a shortlist and want to compare it.
 
 What should you prepare before the first call?
 
