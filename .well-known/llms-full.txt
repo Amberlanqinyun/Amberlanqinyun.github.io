@@ -5415,6 +5415,130 @@ A: Yes, for the basics. An owner can write clear answers to the questions custom
 Q: What does an AI SEO agency charge in Australia?
 A: Published 2026 guides put AI SEO for a small business at about AUD 800 to 2,000 a month, Sydney AI search tiers at AUD 1,500 to 10,000 or more a month, and AEO and GEO retainers at AUD 3,000 to 15,000 a month. Most agencies do not publish prices, so ask for a written quote.
 
+## AI marketing agency Melbourne: who offers what.
+URL: https://www.flowai.co.nz/blog/ai-marketing-agency-melbourne
+Author: Amber Lan, AI marketing engineer, Auckland
+Updated: 2026-12-11
+
+Short answer: Melbourne's AI marketing providers fall into three groups: AI-native agencies such as AiMRed, established agencies that have added AI services such as Clearwater Agency, Spicy Web and Marketing Eye, and AI search specialists such as Optimising and Webmasters Group. None of the six publishes prices.
+
+Who offers AI marketing in Melbourne?
+
+Melbourne's AI marketing providers fall into three groups: AI-native agencies, established agencies that have added AI services, and AI search specialists. In December 2026, six Melbourne providers met this guide's criteria, and two interstate agencies on the Australian list have Melbourne offices.
+
+The label is used broadly, so read the type before the name. What is an AI marketing agency? explains the term, and the Australian list covers providers in other cities.
+
+How did Amber Lan build this list?
+
+This list includes a provider only when it meets three published criteria, checked against its own website on 11 December 2026. Each entry describes what the provider says it does, with a link to the page. Providers are grouped by type and are not ranked.
+
+A public website that describes the service.
+
+AI marketing services offered to Melbourne businesses, stated on that site.
+
+Public evidence of delivery: named clients, case studies, testimonials or reviews.
+
+Prices appear only where a provider publishes them. The claims quoted are the providers' own, and Amber Lan has not independently verified them. Names that appeared only in directories, or whose sites showed no evidence of delivery, were left out. Amber Lan publishes this page and does not have a Melbourne office.
+
+Which agencies offer AI marketing in Melbourne?
+
+Six Melbourne providers met the criteria: AiMRed, Clearwater Agency, Spicy Web, Marketing Eye, Optimising and Webmasters Group. The table shows what each lists on its own site.
+
+ProviderWhereTypeAI services stated on its sitePrices published
+
+AiMRedDoncasterAI-native agencyGEO, AI data analytics and AI ad creatives, with SEO, paid ads and XiaohongshuNo
+
+Clearwater AgencyCremorneEstablished agency adding AIAI SEO across ChatGPT and other AI answers, with a free AI SEO auditNo
+
+Spicy WebSouthbank and FrankstonEstablished agency adding AIGenerative engine optimisation, with a free GEO auditNo
+
+Marketing EyeSouth YarraEstablished agency adding AIAI marketing consulting in three packagesNo
+
+OptimisingRichmondAI search specialistAI visibility audits, GEO campaigns and monthly reportingNo
+
+Webmasters GroupDerrimutAI search specialistAEO, AI SEO and GEO for Melbourne businessesNo
+
+AiMRed (Doncaster)
+
+AiMRed's site describes a digital marketing, SEO, GEO and AI agency on Doncaster Road. It lists GEO, AI data analytics and AI ad creatives beside SEO, Google, Meta and TikTok ads, CRM work and Xiaohongshu (RED) management, which is useful for brands that sell to Xiaohongshu users. Case studies name clients such as WAW Outdoor and MeHomes Property. No prices are published.
+
+Clearwater Agency (Cremorne)
+
+Clearwater Agency's AI SEO page offers work to make a brand the answer returned by ChatGPT and other AI tools, starting with a free AI SEO audit. It is a Melbourne digital marketing agency in Cremorne, and its case studies name Wilson Parking, Tiger Mist and Häagen-Dazs. Ask which of those involved AI search, since the case study titles do not say. No prices are published.
+
+Spicy Web (Southbank and Frankston)
+
+Spicy Web's GEO page offers generative engine optimisation for visibility in ChatGPT, Google AI Overviews and Bing Copilot, with a free GEO audit. It is a web agency whose contact page lists Southbank and Frankston, and the page shows client reviews and cites Australian Good Design Awards for work with clients including the Public Transport Ombudsman. No prices are published.
+
+Marketing Eye (South Yarra)
+
+Marketing Eye's AI marketing consulting page offers Basic, Advanced and Premium packages covering AI strategy, content automation and CRM work. Its contact page gives an office on Malvern Road, and its home page claims more than 19 years of outsourced marketing for small and medium businesses. No prices appear on the AI page.
+
+Optimising (Richmond)
+
+Optimising's AI search page describes a Melbourne SEO agency that has worked on AI search since 2024. It sells AI visibility audits, GEO campaigns and monthly AI visibility reporting, run alongside SEO, and its contact page places it in Richmond. Its named example is an AI readiness audit for Tourism Western Australia. No prices are published.
+
+Webmasters Group (Derrimut)
+
+Webmasters Group's AEO page covers visibility for Melbourne businesses in Google's AI answers, ChatGPT, Copilot, Gemini and Perplexity. Its home page places it in Derrimut, in Melbourne's west, claims 12 years of experience, shows named testimonials such as Kite Financial Services and offers a free 30-minute session. No prices are published.
+
+Which interstate agencies have Melbourne offices?
+
+Two agencies on the Australian list are based elsewhere and list a Melbourne office. Prosperity Media, a Sydney agency that works only in SEO and GEO, lists South Yarra. Due North, a Brisbane AI agency that builds sales and customer service agents, lists Hawthorn.
+
+Both are described in full on the Australian list, and Due North also appears in the Brisbane guide.
+
+What does an AI marketing agency cost in Melbourne?
+
+None of the six Melbourne providers on this page publishes prices, so published Australian figures are the best guide. They put AI search work for a small business at about AUD 800 to 2,000 a month, and fuller programmes well above that.
+
+Marketix Digital's November 2025 guide puts AI SEO for small businesses at AUD 800 to 2,000 a month.
+
+Intelligent Resourcing, a Victorian agency, puts AEO and GEO retainers in Australia at AUD 3,000 to 15,000 a month.
+
+Digital Nomads HQ's June 2026 audit suggests AUD 1,500 to 3,000 a month for a local business on one channel, and AUD 3,000 to 6,000 for an established business on two.
+
+Ask every provider for a written quote with the scope attached. The Australian agency cost guide sets out retainers, hourly rates and what each should include.
+
+Do you need a Melbourne agency, or can the work be remote?
+
+Most AI marketing work is done on your website and accounts, so it can be run from anywhere. A Melbourne provider is worth choosing when you want to meet in person, when local knowledge of suburbs and competitors matters, or when your team needs training on site.
+
+A remote provider can still do the work well. Australia's Spam Act and Privacy Act apply to marketing sent to Australians whoever runs it, so ask any provider how it handles consent and customer data.
+
+How do you choose between them?
+
+Choose by the job first. For visibility in AI answers, look at Optimising, Webmasters Group, Clearwater Agency or Spicy Web. For paid ads and Xiaohongshu with AI behind them, look at AiMRed. For a marketing plan and an outsourced team, look at Marketing Eye.
+
+Then put the same questions to each one. The 12 questions to ask before you sign gives the list, and how to choose an AI SEO agency covers the checks for AI search work.
+
+Where Amber Lan fits
+
+Amber Lan is an AI marketing engineer based in Auckland who works remotely with Australian businesses. There is no Melbourne office. If meeting in person matters to you, choose from the list above.
+
+She builds the system on your own website and accounts, then hands it over with documentation. The services page sets out what she builds. Each build starts with a written scope and is priced per project.
+
+The short version
+
+Six providers in Melbourne met this guide's criteria in December 2026: AiMRed, Clearwater Agency, Spicy Web, Marketing Eye, Optimising and Webmasters Group. Prosperity Media and Due North have Melbourne offices.
+
+None publishes prices. The list is not ranked, so pick by the job you need done and ask each provider the same questions.
+
+If remote work suits you, talk to Amber.
+
+Q: What is the best AI marketing agency in Melbourne?
+A: No independent ranking of Melbourne AI marketing agencies exists, so this guide does not name a best one. The right choice depends on the job: Optimising and Webmasters Group specialise in AI search, AiMRed pairs AI with paid ads and Xiaohongshu, and Clearwater Agency, Spicy Web and Marketing Eye add AI services to a wider offer.
+Q: How much does an AI marketing agency cost in Melbourne?
+A: None of the six Melbourne providers on this page publishes prices. Published Australian guides put AI SEO for a small business at AUD 800 to 2,000 a month, and Intelligent Resourcing, a Victorian agency, puts AEO and GEO retainers at AUD 3,000 to 15,000 a month. Ask for a written quote with the scope attached.
+Q: Which Melbourne agencies specialise in AI search?
+A: Optimising in Richmond and Webmasters Group in Derrimut both lead with AI search work on their own sites. Clearwater Agency in Cremorne and Spicy Web in Southbank offer it alongside other services. Prosperity Media, a Sydney agency that works only in SEO and GEO, has an office in South Yarra.
+Q: Is there an AI marketing agency for Chinese-speaking customers in Melbourne?
+A: AiMRed in Doncaster lists Xiaohongshu (RED) management alongside SEO, GEO, paid ads and AI analytics on its own site. That suits a Melbourne business that sells to Xiaohongshu users. Ask to see a case study in your industry before signing.
+Q: Can a provider outside Melbourne do the work?
+A: Yes. AI marketing work is done on your website and accounts, so it can be run remotely. Australia's Spam Act and Privacy Act apply to marketing sent to Australians whoever runs it. Amber Lan works this way from Auckland. If meeting in person matters, choose a provider in Melbourne.
+Q: How was this list compiled?
+A: Amber Lan included a provider only when its own website described the service, offered AI marketing work to Melbourne businesses and showed public evidence of delivery such as named clients, case studies, testimonials or reviews. Each entry draws on the provider's own pages, read on 11 December 2026. The list is not ranked.
+
 ## AI marketing agency Brisbane: who offers what.
 URL: https://www.flowai.co.nz/blog/ai-marketing-agency-brisbane
 Author: Amber Lan, AI marketing engineer, Auckland
@@ -5426,7 +5550,7 @@ Who offers AI marketing in Brisbane?
 
 Brisbane has three kinds of AI marketing provider: agencies built around AI from the start, established agencies that have added AI services, and independent consultants who build the system and hand it over. In December 2026, six Brisbane providers met this guide's criteria, plus one on the Gold Coast and one on the Sunshine Coast.
 
-The label is used broadly, so read the type before the name. What is an AI marketing agency? explains the term, and the Australian list covers providers in other cities.
+The label is used broadly, so read the type before the name. What is an AI marketing agency? explains the term, the Australian list covers providers in other cities, and there is a separate Melbourne guide.
 
 How did Amber Lan build this list?
 
@@ -8278,7 +8402,7 @@ Which are the best AI marketing agencies in Australia?
 
 No independent ranking of Australian AI marketing agencies exists, so this guide groups providers by type and does not name a best one. The best choice depends on the job: an AI search specialist for visibility in AI answers, an AI-native agency for a full build, an automation firm for follow-up and bookings.
 
-For one city in detail, see AI marketing agencies in Brisbane.
+For one city in detail, see AI marketing agencies in Brisbane or AI marketing agencies in Melbourne.
 
 Most "best of" lists come from agencies ranking themselves or from directories that sell placement, as the next section shows. To compare AI marketing agencies fairly, put the same questions to each one. The 12 questions to ask before you sign gives the list, what is an AI marketing agency? explains the term, and how to choose an AI SEO agency covers AI search providers.
 
