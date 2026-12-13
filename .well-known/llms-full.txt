@@ -5253,6 +5253,130 @@ A: There is no published forecast for small agencies in Australia or New Zealand
 Q: What should I ask my agency about AI?
 A: Ask which parts of your work AI now produces, who reviews each piece before it goes out, whether the saving shows in your price or in more output, and what you keep if you leave. An agency that has thought about this can answer all four in one meeting.
 
+## AI marketing agency Sydney: who offers what.
+URL: https://www.flowai.co.nz/blog/ai-marketing-agency-sydney
+Author: Amber Lan, AI marketing engineer, Auckland
+Updated: 2026-12-14
+
+Short answer: Sydney's AI marketing providers fall into three groups: AI-native agencies such as Flowterra Labs, established agencies that have added AI services such as Webprofits, Online Marketing Gurus, Yoghurt Digital and Creativ Digital, and AI search specialists such as Prosperity Media. None of the six publishes a price for its AI marketing work.
+
+Who offers AI marketing in Sydney?
+
+Sydney's AI marketing providers fall into three groups: AI-native agencies, established agencies that have added AI services, and AI search specialists. In December 2026, six Sydney providers met this guide's criteria, and one Melbourne agency on the Australian list has a Sydney office.
+
+The label is used broadly, so read the type before the name. What is an AI marketing agency? explains the term, and the Australian list covers providers in other cities.
+
+How did Amber Lan build this list?
+
+This list includes a provider only when it meets three published criteria, checked against its own website on 14 December 2026. Each entry describes what the provider says it does, with a link to the page. Providers are grouped by type and are not ranked.
+
+A public website that describes the service.
+
+AI marketing services offered to Sydney businesses, stated on that site.
+
+Public evidence of delivery: named clients, case studies, testimonials or reviews.
+
+Prices appear only where a provider publishes them. The claims quoted are the providers' own, and Amber Lan has not independently verified them. Names that appeared only in directories, firms based in another city that serve Sydney remotely, and sites that showed no evidence of delivery were left out. Amber Lan publishes this page and does not have a Sydney office.
+
+Which agencies offer AI marketing in Sydney?
+
+Six Sydney providers met the criteria: Flowterra Labs, Webprofits, Online Marketing Gurus, Yoghurt Digital, Creativ Digital and Prosperity Media. The table shows what each lists on its own site.
+
+ProviderWhereTypeAI services stated on its sitePrices published
+
+Flowterra LabsSydneyAI-native agencyAI search and visibility, AI automation, marketing due diligenceDue diligence review only
+
+WebprofitsSydney CBDEstablished agency adding AISEO and AEO, with paid and lifecycle marketing run inside Claude CodeNo
+
+Online Marketing GurusCrows NestEstablished agency adding AIGenerative engine optimisation and AI SEONo
+
+Yoghurt DigitalSurry HillsEstablished agency adding AIGEO, AEO, AI SEO and LLM services inside SEONo
+
+Creativ DigitalCrows NestEstablished agency adding AIAI search optimisation, beside web development and SEONo
+
+Prosperity MediaSurry HillsAI search specialistGEO, digital PR placements and citation workNo
+
+Flowterra Labs (Sydney)
+
+Flowterra Labs' home page describes a Sydney-based agency helping service businesses in Australia and the United States with search and visibility, AI automation and marketing due diligence before an acquisition. It says clients work directly with the founders. Its one case study is a specialist surgery practice in Los Angeles. The only price shown is for a due diligence review, from US$2,095, and no price appears for search or automation work.
+
+Webprofits (Sydney CBD)
+
+Webprofits' SEO and AEO page says senior SEO strategists run technical SEO, content and AI visibility inside Claude Code, connected to a client's Search Console, analytics and site. Its contact page gives an office on Clarence Street, and its home page says it was founded in 2006 and works with ecommerce brands from $100,000 a month and lead generation businesses. Case studies name Aussie Broadband. No prices are published.
+
+Online Marketing Gurus (Crows Nest)
+
+Online Marketing Gurus' AI SEO page sells generative engine optimisation and offers five Google top-10 keywords and five AI citations within 120 days, or the client pays half. Its home page gives an address on Alexander Street and claims more than 1,000 clients, and one case study reports growth in AI Overview share of voice for Safety Xpress. Read the terms of the offer before relying on it. No prices are published.
+
+Yoghurt Digital (Surry Hills)
+
+Yoghurt Digital's site describes a Sydney digital marketing agency working since 2014, and lists GEO, AEO, AI SEO and LLM services inside its SEO practice, alongside paid media and conversion optimisation. Its contact page gives an office on Foveaux Street, and its named clients include H&R Block and P&O Cruises. Ask how its AI search work is measured, since the site gives little detail. No prices are published.
+
+Creativ Digital (Crows Nest)
+
+Creativ Digital's AI search optimisation page offers work to make a brand easier for AI systems to understand and recommend, in Sydney or across Australia. It is a web development company on Albany Street that says it has worked with startups and established businesses since 2007, and its home page shows a client testimonial and a project portfolio. The AI search page names no client, so ask for an example. No prices are published.
+
+Prosperity Media (Surry Hills)
+
+Prosperity Media's GEO page says it is based in Sydney, operates across Asia Pacific and builds the citations that AI tools draw on. It works only in SEO and GEO, and its footer lists offices on Kippax Street in Surry Hills and in South Yarra, Melbourne. The Australian list describes its services in full. No prices are published.
+
+Which interstate agencies have Sydney offices?
+
+One agency on the Australian list is based elsewhere and lists a Sydney office. Marketing Eye, a Melbourne agency that sells AI marketing consulting in three packages, gives a Sydney office on William Street in Woolloomooloo on its contact page.
+
+It is described in full on the Australian list and in the Melbourne guide. The Brisbane guide covers providers in south-east Queensland.
+
+What does an AI marketing agency cost in Sydney?
+
+None of the six Sydney providers on this page publishes a price for AI marketing work, so published guides are the best reference. One Sydney guide puts AI search work at AUD 1,500 to 2,500 a month at the entry level, and fuller programmes well above that.
+
+Horntech's May 2026 Sydney guide lists AI search tiers at AUD 1,500 to 2,500, AUD 3,000 to 5,000 and AUD 6,000 to 10,000 or more a month, usually on a 90-day or six-month minimum.
+
+Marketix Digital's November 2025 guide puts AI SEO for small businesses at AUD 800 to 2,000 a month.
+
+Digital Nomads HQ's June 2026 audit suggests AUD 1,500 to 3,000 a month for a local business on one channel, and AUD 3,000 to 6,000 for an established business on two.
+
+Ask every provider for a written quote with the scope attached. The Australian agency cost guide sets out retainers, hourly rates and what each should include.
+
+Do you need a Sydney agency, or can the work be remote?
+
+Most AI marketing work is done on your website and accounts, so it can be run from anywhere. A Sydney provider is worth choosing when you want to meet in person, when local knowledge of suburbs and competitors matters, or when your team needs training on site.
+
+A remote provider can still do the work well. Australia's Spam Act and Privacy Act apply to marketing sent to Australians whoever runs it, so ask any provider how it handles consent and customer data.
+
+How do you choose between them?
+
+Choose by the job first. For citations and visibility in AI answers alone, look at Prosperity Media. For AI search inside a wider marketing programme, look at Webprofits, Online Marketing Gurus or Yoghurt Digital. For a small service business that wants AI search and automation together, look at Flowterra Labs. For a new website with AI search built in, look at Creativ Digital.
+
+Then put the same questions to each one. The 12 questions to ask before you sign gives the list, and how to choose an AI SEO agency covers the checks for AI search work.
+
+Where Amber Lan fits
+
+Amber Lan is an AI marketing engineer based in Auckland who works remotely with Australian businesses. There is no Sydney office. If meeting in person matters to you, choose from the list above.
+
+She builds the system on your own website and accounts, then hands it over with documentation. The services page sets out what she builds. Each build starts with a written scope and is priced per project.
+
+The short version
+
+Six providers in Sydney met this guide's criteria in December 2026: Flowterra Labs, Webprofits, Online Marketing Gurus, Yoghurt Digital, Creativ Digital and Prosperity Media. Marketing Eye has a Sydney office.
+
+None publishes a price for AI marketing work. The list is not ranked, so pick by the job you need done and ask each provider the same questions.
+
+If remote work suits you, talk to Amber.
+
+Q: What is the best AI marketing agency in Sydney?
+A: No independent ranking of Sydney AI marketing agencies exists, so this guide does not name a best one. The right choice depends on the job: Prosperity Media works only in SEO and GEO, Flowterra Labs builds AI search and automation for small service businesses, and Webprofits, Online Marketing Gurus, Yoghurt Digital and Creativ Digital add AI search to a wider offer.
+Q: How much does an AI marketing agency cost in Sydney?
+A: None of the six Sydney providers on this page publishes a price for AI marketing work. Horntech's May 2026 Sydney guide lists AI search tiers at AUD 1,500 to 2,500, AUD 3,000 to 5,000 and AUD 6,000 to 10,000 or more a month. Ask for a written quote with the scope attached.
+Q: Which Sydney agencies specialise in AI search?
+A: Prosperity Media in Surry Hills works only in SEO and GEO. Online Marketing Gurus and Creativ Digital in Crows Nest, Yoghurt Digital in Surry Hills and Webprofits in the CBD each sell AI search work alongside other services. Flowterra Labs lists AI search with automation for small service businesses.
+Q: Is there an AI digital marketing agency in Sydney for small businesses?
+A: Flowterra Labs says it works with service businesses and that clients deal directly with the founders. Creativ Digital says it has worked with startups and established businesses since 2007. Larger agencies such as Webprofits state a minimum size on their own sites, so check that you fit before you enquire.
+Q: Can a provider outside Sydney do the work?
+A: Yes. AI marketing work is done on your website and accounts, so it can be run remotely. Australia's Spam Act and Privacy Act apply to marketing sent to Australians whoever runs it. Amber Lan works this way from Auckland. If meeting in person matters, choose a provider in Sydney.
+Q: How was this list compiled?
+A: Amber Lan included a provider only when its own website described the service, offered AI marketing work to Sydney businesses and showed public evidence of delivery such as named clients, case studies, testimonials or reviews. Each entry draws on the provider's own pages, read on 14 December 2026. The list is not ranked.
+
 ## What is an AI marketing agency?
 URL: https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency
 Author: Amber Lan, AI marketing engineer, Auckland
@@ -8530,7 +8654,7 @@ Which are the best AI marketing agencies in Australia?
 
 No independent ranking of Australian AI marketing agencies exists, so this guide groups providers by type and does not name a best one. The best choice depends on the job: an AI search specialist for visibility in AI answers, an AI-native agency for a full build, an automation firm for follow-up and bookings.
 
-For one city in detail, see AI marketing agencies in Brisbane or AI marketing agencies in Melbourne.
+For one city in detail, see AI marketing agencies in Sydney, AI marketing agencies in Melbourne or AI marketing agencies in Brisbane.
 
 Most "best of" lists come from agencies ranking themselves or from directories that sell placement, as the next section shows. To compare AI marketing agencies fairly, put the same questions to each one. The 12 questions to ask before you sign gives the list, what is an AI marketing agency? explains the term, and how to choose an AI SEO agency covers AI search providers.
 
