@@ -5127,6 +5127,132 @@ AI-search optimisation helps AI assistants such as ChatGPT, Claude and Perplexit
 # Guides (full text)
 
 <!-- blog-full:start -->
+## Will AI replace marketing agencies?
+URL: https://www.flowai.co.nz/blog/will-ai-replace-marketing-agencies
+Author: Amber Lan, AI marketing engineer, Auckland
+Updated: 2026-12-14
+
+Short answer: AI will replace much of what agencies bill for today, which is production: drafts, reports, keyword research and scheduling. It will not replace the parts clients keep paying for: knowing the market, deciding what to say and being accountable for the result. Agencies that sell hours are exposed. Agencies that sell outcomes are far safer.
+
+Will marketing agencies be replaced by AI?
+
+AI will replace much of what agencies bill for today, which is production: drafts, reports, keyword research and scheduling. It will not replace the parts clients keep paying for: knowing the market, deciding what to say and being accountable for the result. Agencies that sell hours are exposed. Agencies that sell outcomes are far safer.
+
+The forecasts are large, and they are forecasts. Forrester's October 2025 predictions for marketing agencies put the average agency headcount cut in 2025 at 8% and forecast a 15% reduction in agency jobs in 2026, driven by automation and AI. Its longer view is calmer. Forrester's June 2023 workforce forecast expected US advertising agencies to lose 32,000 jobs to automation by 2030, or 7.5% of the agency workforce.
+
+Both figures describe large agencies, mostly in the United States. No comparable forecast has been published for Australia or New Zealand. Read together they say the same thing: agencies will employ fewer people to do the same work, and the agency as a kind of business continues.
+
+Which agency work is AI already doing?
+
+AI already does a large share of agency production work: first drafts of content, keyword and audience research, reporting and administration. The published figures measure how widely AI is used for each task, and none of them measures how much of a finished piece of work AI produced.
+
+That gap matters, so the table below gives only what each source measured, with its date.
+
+Agency workWhat the published figure saysSource and dateWho should review it
+
+Content drafts88% of B2B marketers say their organisation uses AI tools to create contentContent Marketing Institute and MarketingProfs, November 2026An editor who knows your business
+
+All marketing activityMarketing leaders put AI at 24.17% of marketing activity, and expect 55.91% within three yearsThe CMO Survey topline report, 2026The marketing lead
+
+Clerical and administrative work28% of the agency jobs forecast to be lost to generative AI by 2030Forrester, June 2023, US agenciesThe account lead
+
+Sales support22% of those forecast job lossesForrester, June 2023, US agenciesThe account lead
+
+Market research18% of those forecast job lossesForrester, June 2023, US agenciesA strategist
+
+The review column is advice from this guide, and the other columns come from the sources named. For what a working week looks like at an agency built on these systems, see what is an AI marketing agency?
+
+Speed is the clearest gain so far. In the same Content Marketing Institute report, 78% of marketers said AI had contributed speed and 12% said it had contributed better performance. AI has made agency production faster. The evidence that it has made the marketing work better is much thinner.
+
+Which work still needs a person?
+
+Four parts of agency work still need a person: knowing the client's market, deciding what to say, checking what goes out, and answering for the result. These are also the parts that clients say they value most, and the parts where agencies most often fall short.
+
+Knowing the business. Setup's 2025 Marketing Relationship Survey found 44% of clients who ended an agency relationship said the agency did not understand their business. It is a small sample of about 100 responses, mostly from larger US brands.
+
+Original thinking. Forrester's 2023 forecast found originality was the biggest factor lowering a job's chance of being automated, and expected creative roles to grow as a share of agency jobs.
+
+Review. Someone has to check claims, prices and tone before anything is published under your name. A system can draft a wrong price as fluently as a right one.
+
+Accountability. When a campaign brings no enquiries, a person has to explain why and change the plan.
+
+Forrester also expected writers and editors to use generative AI to raise their own output, which is a different thing from being replaced by it. The likely agency team is smaller and more senior, with each person supported by AI systems.
+
+What happens to agency prices?
+
+Agency pricing is moving from hours to outputs. When a draft takes minutes, time stops being a fair measure of value, so more clients now pay a fixed fee for a defined piece of work. Payment tied to results is growing more slowly, because results are harder to measure and agree.
+
+The clearest evidence comes from large advertisers. A World Federation of Advertisers and Agency Mania Solutions study, published 29 September 2026, found labour-based payment had fallen from 54% of multinational advertisers in 2011 to 19%, while fixed-fee or output models rose from 20% to 33%. The study covered 69 multinational companies.
+
+Three more findings from the same study are useful to a small business:
+
+AI is expected to speed this up. 20% of respondents were already changing how they pay agencies in response to AI, and 61% intended to.
+
+Payment by results is still small. Across most disciplines, between 67% and 80% of respondents said performance-based pay made up less than 20% of what they pay an agency.
+
+Asia Pacific leads on fixed fees. Fixed-fee or output-based arrangements were the most common model in the region, at 44%.
+
+Small-business retainers in Australia and New Zealand are a different market, and no study tracks how they are changing. The New Zealand agency cost guide and the Australian agency cost guide give current published prices.
+
+What should a business owner do with this?
+
+A business owner should keep paying for judgement and stop paying for hours. Ask your agency which work AI now produces, who reviews it, and whether the saving shows up in your price or in more output. Then decide whether you still need a retainer at all.
+
+Ask what changed. Which parts of your work does AI now produce, and who checks each piece before it goes out?
+
+Ask where the saving went. A lower price, more output for the same price, or a better margin for the agency are all possible answers. You are entitled to know which.
+
+Move to a fixed scope. Pay for a defined set of deliverables each month. A written scope of work makes this simple to agree.
+
+Check what you keep. Accounts, content and any systems built for you should stay in your name if you leave.
+
+Compare the other options. Marketing agency alternatives and agency, freelancer or in-house hire set out what else the same budget buys.
+
+Cancelling the agency and buying tools works when someone inside the business has a few hours every week to run them and check the output. Without that person, the tools sit unused and the enquiries slow down.
+
+What should an agency owner do with this?
+
+An agency owner should price the work by output, show clients the review step, and move people from production to judgement. Australian agencies already name the change as their hardest near-term task, and clients are starting to ask the questions in the section above.
+
+Mediaweek's June 2026 report on the Independent Media Agencies of Australia census, drawn from 157 independent media agencies, found 33.9% named adopting AI and generative AI in their workflows as their biggest near-term challenge. The same census named AI-assisted creative and media optimisation as the biggest growth opportunity.
+
+Price by output. A fixed fee for a defined result survives faster production. An hourly rate shrinks with it.
+
+Make review visible. Tell clients who checks each piece and what they check for. It is the part of the service a tool cannot copy.
+
+Build systems clients can inspect. Showing the inputs, the outputs and the review step is the quickest way to separate a real AI practice from a label.
+
+Retrain before you reduce. The people who know your clients' businesses are the ones the forecasts say become more valuable.
+
+Where Amber Lan fits
+
+Amber Lan is an AI marketing engineer in Auckland who rebuilds a company's marketing function around AI agents and runs it with the client's team, working remotely across New Zealand and Australia. She is one engineer, so if you want a team to run campaigns for you each month, an agency from the Australian list or the New Zealand list fits better.
+
+If you want the production system on your own accounts, with your team reviewing the output, the five sprints show the order of the build and AI marketing services sets out what each agent runs.
+
+It starts with a written scope. Each build is scoped and priced per project.
+
+The short version
+
+AI is taking over agency production, and the forecasts point to smaller agency teams. Forrester forecast a 15% reduction in agency jobs in 2026 and a 7.5% loss of US agency jobs to automation by 2030. Knowing the market, deciding what to say, review and accountability stay with people.
+
+Pricing is following the work. Among multinational advertisers, payment for labour has fallen from 54% to 19% since 2011. Ask your agency what AI now produces, who reviews it and where the saving went, and pay for a fixed scope.
+
+The AI marketing statistics page holds the wider figures for Australia and New Zealand. To see which option fits your business, talk to Amber.
+
+Q: Should I cancel my agency and use AI tools?
+A: Only if you have the hours to run the tools and check what they produce. AI tools draft quickly, but someone still has to decide what to say, check the claims and follow up enquiries. If nobody in the business has a few hours a week for that, keep outside help and renegotiate what you pay for.
+Q: Will AI make marketing agencies cheaper?
+A: It should lower the cost of production work such as drafts and reports, and it is already changing how agencies charge. A WFA study published in September 2026 found only 19% of multinational advertisers still pay agencies mainly for labour, down from 54% in 2011. Strategy and review time is unlikely to get cheaper.
+Q: How are marketing agencies using AI today?
+A: Mostly for production: drafting content, keyword and audience research, reporting and ad variants. The Content Marketing Institute's November 2026 report found 88% of B2B marketers say their organisation uses AI tools to create content. Fewer agencies run a whole workflow on AI from research to report.
+Q: Which agency jobs are most at risk from AI?
+A: Process roles. Forrester's 2023 forecast for US agencies named clerical roles, sales and connected roles, and market research roles as the largest shares of jobs lost to generative AI by 2030. The same forecast expected creative, management and data science roles to grow as a share of agency jobs.
+Q: Will AI replace small local marketing agencies?
+A: There is no published forecast for small agencies in Australia or New Zealand. The same logic applies at any size: an agency that mainly sells production hours competes with tools its clients can now use themselves, while one that knows the local market and stands behind results keeps its place.
+Q: What should I ask my agency about AI?
+A: Ask which parts of your work AI now produces, who reviews each piece before it goes out, whether the saving shows in your price or in more output, and what you keep if you leave. An agency that has thought about this can answer all four in one meeting.
+
 ## What is an AI marketing agency?
 URL: https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency
 Author: Amber Lan, AI marketing engineer, Auckland
@@ -5253,6 +5379,8 @@ Marketing agencies in 2026 use AI mostly for production: drafting content, resea
 There is no reliable public count of what agencies themselves do, so the closest measure is of marketers. The Content Marketing Institute and MarketingProfs report "B2B Content and Marketing Trends: Insights for 2027", published November 2026, found 88% of B2B marketers say their organisation uses AI tools to create content. Asked what AI has contributed, 78% said speed and 12% said better performance.
 
 That gap is the thing to ask an agency about. Faster drafts are easy to get. Better results need a system that reads your own data, a person who reviews the output and a report that ties the work to enquiries.
+
+Whether this ends with agencies being replaced is a separate question, covered in will AI replace marketing agencies?
 
 Where Amber Lan fits
 

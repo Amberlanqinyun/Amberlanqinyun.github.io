@@ -5,8 +5,17 @@
   <link href="https://www.flowai.co.nz/feed.xml" rel="self"/>
   <link href="https://www.flowai.co.nz/"/>
   <id>https://www.flowai.co.nz/</id>
-  <updated>2026-12-11T00:00:00+13:00</updated>
+  <updated>2026-12-14T00:00:00+13:00</updated>
   <author><name>Amber Lan</name></author>
+  <entry>
+    <title>Will AI replace marketing agencies?</title>
+    <link href="https://www.flowai.co.nz/blog/will-ai-replace-marketing-agencies"/>
+    <id>https://www.flowai.co.nz/blog/will-ai-replace-marketing-agencies</id>
+    <published>2026-12-14T00:00:00+13:00</published>
+    <updated>2026-12-14T00:00:00+13:00</updated>
+    <summary>AI is replacing agency production work, not agency judgement. What that means for retainers, for agency staff and for the businesses that hire them.</summary>
+    <category term="Costs and choices"/>
+  </entry>
   <entry>
     <title>What is an AI marketing agency?</title>
     <link href="https://www.flowai.co.nz/blog/what-is-an-ai-marketing-agency"/>
