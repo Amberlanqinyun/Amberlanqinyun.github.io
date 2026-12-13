@@ -35,6 +35,14 @@
     "source": "src/blog/ai-for-marketers.html",
     "sha": "96bfd91975ca"
   },
+  "src/zh/blog/ai-marketing-agency-brisbane.html": {
+    "source": "src/blog/ai-marketing-agency-brisbane.html",
+    "sha": "73b48fb611e0"
+  },
+  "src/zh/blog/ai-marketing-agency-melbourne.html": {
+    "source": "src/blog/ai-marketing-agency-melbourne.html",
+    "sha": "caa4e47a39bf"
+  },
   "src/zh/blog/ai-marketing-automation-small-business.html": {
     "source": "src/blog/ai-marketing-automation-small-business.html",
     "sha": "593a973e8c7c"
@@ -57,7 +65,7 @@
   },
   "src/zh/blog/ai-marketing-providers-australia.html": {
     "source": "src/blog/ai-marketing-providers-australia.html",
-    "sha": "d0dc1a088bea"
+    "sha": "b65ef0cdc733"
   },
   "src/zh/blog/ai-marketing-providers-new-zealand.html": {
     "source": "src/blog/ai-marketing-providers-new-zealand.html",
@@ -82,6 +90,10 @@
   "src/zh/blog/ai-marketing-transformation-small-business.html": {
     "source": "src/blog/ai-marketing-transformation-small-business.html",
     "sha": "ed873ec4b558"
+  },
+  "src/zh/blog/ai-seo-agency.html": {
+    "source": "src/blog/ai-seo-agency.html",
+    "sha": "32a2897b724d"
   },
   "src/zh/blog/claude-code-for-marketing-agencies.html": {
     "source": "src/blog/claude-code-for-marketing-agencies.html",
@@ -174,6 +186,10 @@
   "src/zh/blog/what-is-an-ai-cmo.html": {
     "source": "src/blog/what-is-an-ai-cmo.html",
     "sha": "00653746f848"
+  },
+  "src/zh/blog/what-is-an-ai-marketing-agency.html": {
+    "source": "src/blog/what-is-an-ai-marketing-agency.html",
+    "sha": "8efa79bed6f2"
   },
   "src/zh/blog/what-is-an-ai-marketing-agent.html": {
     "source": "src/blog/what-is-an-ai-marketing-agent.html",
